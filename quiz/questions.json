@@ -1,0 +1,3302 @@
+[
+ {
+  "id": 1,
+  "savol": "AKT qisqartmasi o‘zbek tilida nimani anglatadi?",
+  "variantlar": [
+   "Axborot-kommunikatsiya texnologiyalari",
+   "Avtomatlashtirilgan kompyuter tizimlari",
+   "Aniqlangan korporativ texnologiyalar",
+   "Axborotli kompyuter texnikasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 2,
+  "savol": "Iqtisodiyotda AKT ning asosiy vazifasi nimadan iborat?",
+  "variantlar": [
+   "Axborot oqimlarini boshqarish",
+   "Mahsulot narxini oshirish",
+   "Ishchilar sonini ko‘paytirish",
+   "Soliq stavkasini belgilash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 3,
+  "savol": "AKT iqtisodiy jarayonlarga qanday ta’sir ko‘rsatadi?",
+  "variantlar": [
+   "Xarajatlarni kamaytiradi",
+   "Soliq stavkalarini belgilaydi",
+   "Jahon narxlarini oshiradi",
+   "Erkin raqobatni cheklaydi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 4,
+  "savol": "Ma’lumot qayta ishlanib ma’no kasb etsa, nimaga aylanadi?",
+  "variantlar": [
+   "Foydali axborotga",
+   "Oddiy signalga",
+   "Texnik hujjatga",
+   "Statistik jadvalga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 5,
+  "savol": "Ma’lumot tushunchasi o‘z mohiyatiga ko‘ra nimani ifodalaydi?",
+  "variantlar": [
+   "Qayta ishlanmagan belgilarni",
+   "Umumlashgan ilmiy qarashni",
+   "Tajribaga asoslangan xulosani",
+   "Tasdiqlangan rasmiy hisobni"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 6,
+  "savol": "Bilim axborotdan nimasi bilan farq qiladi?",
+  "variantlar": [
+   "Tajribaga asoslangan umumlashma",
+   "Tasodifiy raqamlarning to‘plami",
+   "O‘lchangan fizik kattalik qiymati",
+   "Qayta ishlanmagan belgilar ketma-ketligi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 7,
+  "savol": "Axborotning ishonchlilik xususiyati nimani bildiradi?",
+  "variantlar": [
+   "Haqiqatga mos kelishi",
+   "Juda tez uzatilishi",
+   "Hajmining kattaligi",
+   "Narxining arzonligi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 8,
+  "savol": "Axborotning dolzarblik xususiyati nimaga bog‘liq?",
+  "variantlar": [
+   "Vaqtida yetib kelishiga",
+   "Uzatish narxi pastligiga",
+   "Hajmining kichikligiga",
+   "Shaklining chiroyliligiga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 9,
+  "savol": "To‘liqlik xususiyati axborot haqida nimani ko‘rsatadi?",
+  "variantlar": [
+   "Qaror uchun yetarliligini",
+   "Uzatish tezligi yuqoriligini",
+   "Saqlash narxi pastligini",
+   "Shakli qulay bo‘lganini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 10,
+  "savol": "Axborotning qiymatliligi xususiyati qanday aniqlanadi?",
+  "variantlar": [
+   "Foydalanuvchiga keltirgan naf bilan",
+   "Belgilar sonining ko‘pligi bilan",
+   "Saqlash muddatining uzunligi bilan",
+   "Uzatish kanali kengligi bilan"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 11,
+  "savol": "Axborot resurslari deb nimaga aytiladi?",
+  "variantlar": [
+   "Hujjatlashtirilgan axborot majmui",
+   "Kompyuter uskunalarining to‘plami",
+   "Aloqa kanallarining umumiy tarmog‘i",
+   "Dasturchilar mehnat jamoasi majmui"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 12,
+  "savol": "Axborot resurslarining muhim xususiyati nima?",
+  "variantlar": [
+   "Foydalanganda kamaymasligi",
+   "Bir marta ishlatilishi",
+   "Og‘irlikka ega bo‘lishi",
+   "Faqat qog‘ozda saqlanishi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 13,
+  "savol": "Axborot jamiyatining asosiy belgisi nimada?",
+  "variantlar": [
+   "Axborot ulushining ustunligida",
+   "Qishloq xo‘jaligi ustunligida",
+   "Og‘ir sanoat ustunligida",
+   "Savdo tarmog‘i ustunligida"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 14,
+  "savol": "Axborot jamiyatiga o‘tishda yetakchi omil nima?",
+  "variantlar": [
+   "Bilim va texnologiyalar",
+   "Arzon xom ashyo zaxirasi",
+   "Katta yer maydonlari",
+   "Ko‘p sonli ishchilar"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 15,
+  "savol": "Raqamli iqtisodiyot birinchi navbatda nimaga asoslanadi?",
+  "variantlar": [
+   "Raqamli ma’lumotlar oqimiga",
+   "Qo‘l mehnati asosiy ulushiga",
+   "Tabiiy resurs zaxiralariga",
+   "Naqd pul aylanmasi hajmiga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 16,
+  "savol": "Raqamli iqtisodiyotning belgilaridan biri qaysi?",
+  "variantlar": [
+   "Elektron to‘lovlarning ustunligi",
+   "Qog‘oz hujjatlarning ko‘payishi",
+   "Naqd savdoning kengayishi",
+   "Qo‘l mehnatining oshishi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 17,
+  "savol": "Raqamli iqtisodiyotda asosiy resurs nima hisoblanadi?",
+  "variantlar": [
+   "Ma’lumotlar va axborot",
+   "Yer va suv zaxirasi",
+   "Jismoniy qo‘l mehnati",
+   "Tabiiy xom ashyo zaxirasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 18,
+  "savol": "Raqamli iqtisodiyotga o‘tishning birinchi bosqichi qaysi?",
+  "variantlar": [
+   "Infratuzilmani shakllantirish bosqichi",
+   "Platformalarni birlashtirish bosqichi",
+   "Raqamli transformatsiya bosqichi",
+   "Global integratsiyalash bosqichi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 19,
+  "savol": "“Raqamli O‘zbekiston – 2030” qanday hujjat hisoblanadi?",
+  "variantlar": [
+   "Milliy rivojlanish strategiyasi",
+   "Xalqaro savdo kelishuv shartnomasi",
+   "Davlat statistik yillik hisoboti",
+   "Ilmiy tadqiqot konsepsiyasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 20,
+  "savol": "“Raqamli O‘zbekiston – 2030” strategiyasining maqsadi nima?",
+  "variantlar": [
+   "Barcha tarmoqlarni raqamlashtirish",
+   "Soliq stavkalarini keskin oshirish",
+   "Import hajmini sezilarli ko‘paytirish",
+   "Naqd pul aylanmasini oshirish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 21,
+  "savol": "Elektron hukumat tizimi birinchi navbatda kimga xizmat qiladi?",
+  "variantlar": [
+   "Aholi va tadbirkorlarga",
+   "Faqat xorijiy banklarga",
+   "Faqat ilmiy markazlarga",
+   "Faqat sanoat korxonalariga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 22,
+  "savol": "Elektron tijorat tizimlari asosan nimani ta’minlaydi?",
+  "variantlar": [
+   "Onlayn savdo jarayonini",
+   "Qog‘oz hujjat aylanishini",
+   "Qo‘lda hisob yuritishni",
+   "Ishlab chiqarish nazoratini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 23,
+  "savol": "Axborot texnologiyalari infratuzilmasiga nimalar kiradi?",
+  "variantlar": [
+   "Texnik va dasturiy ta’minot",
+   "Faqat tashqi savdo tizimi",
+   "Yalpi ichki mahsulot hajmi",
+   "Bank foiz stavkalari tizimi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 24,
+  "savol": "Hardware atamasi o‘zbek tilida nimani bildiradi?",
+  "variantlar": [
+   "Texnik ta’minot",
+   "Dasturiy ta’minot",
+   "Axborot ta’minoti",
+   "Huquqiy ta’minot"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 25,
+  "savol": "Software atamasining o‘zbekcha muqobili qaysi?",
+  "variantlar": [
+   "Dasturiy ta’minot",
+   "Texnik ta’minot",
+   "Tashkiliy ta’minot",
+   "Huquqiy ta’minot"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 26,
+  "savol": "Qonun va me’yoriy hujjatlar qaysi ta’minotga kiradi?",
+  "variantlar": [
+   "Huquqiy ta’minotga",
+   "Texnik ta’minotga",
+   "Dasturiy ta’minotga",
+   "Axborot ta’minotiga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 27,
+  "savol": "Xodimlar vazifalarini belgilash qaysi ta’minotga tegishli?",
+  "variantlar": [
+   "Tashkiliy ta’minotga",
+   "Texnik ta’minotga",
+   "Huquqiy ta’minotga",
+   "Dasturiy ta’minotga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 28,
+  "savol": "Kompyuter tizimining markaziy qurilmasi qaysi hisoblanadi?",
+  "variantlar": [
+   "Mikroprotsessor qurilmasi",
+   "Lazerli printer qurilmasi",
+   "Optik skaner qurilmasi",
+   "Tashqi xotira qurilmasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 29,
+  "savol": "Printer va skaner qanday qurilmalar hisoblanadi?",
+  "variantlar": [
+   "Periferiya qurilmalari",
+   "Markaziy protsessorlar",
+   "Tizimli dasturlar",
+   "Operatsion tizimlar"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 30,
+  "savol": "Tashqi xotira qurilmasiga qaysi biri misol bo‘ladi?",
+  "variantlar": [
+   "Qattiq disk qurilmasi",
+   "Markaziy protsessor yadrosi",
+   "Operativ xotira moduli",
+   "Video karta kontrolleri"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 31,
+  "savol": "Operativ xotiraning asosiy xususiyati nima?",
+  "variantlar": [
+   "Energiyaga bog‘liq ishlashi",
+   "Ma’lumotni doimiy saqlashi",
+   "Juda sekin ishlab berishi",
+   "Faqat matnlarni saqlashi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 32,
+  "savol": "Smartfon va planshet qanday qurilmalar sirasiga kiradi?",
+  "variantlar": [
+   "Mobil qurilmalar sirasiga",
+   "Server tizimlari sirasiga",
+   "Tarmoq kommutatorlari sirasiga",
+   "Bosma qurilmalar sirasiga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 33,
+  "savol": "Mobil qurilmalarning iqtisodiyotdagi asosiy afzalligi nima?",
+  "variantlar": [
+   "Harakatdagi xizmat imkoniyati",
+   "Juda katta ekran o‘lchami",
+   "Yuqori quvvatli protsessor",
+   "Arzon ishlab chiqarish narxi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 34,
+  "savol": "Dasturiy ta’minot necha asosiy turga bo‘linadi?",
+  "variantlar": [
+   "Uch turga",
+   "To‘rt turga",
+   "Besh turga",
+   "Ikki turga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 35,
+  "savol": "Operatsion tizim dasturiy ta’minotning qaysi turiga kiradi?",
+  "variantlar": [
+   "Tizimli dasturiy ta’minotga",
+   "Amaliy dasturiy ta’minotga",
+   "Instrumental dasturiy ta’minotga",
+   "Tashkiliy dasturiy ta’minotga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 36,
+  "savol": "Microsoft Excel qanday dasturiy ta’minot hisoblanadi?",
+  "variantlar": [
+   "Amaliy dasturiy ta’minot",
+   "Tizimli dasturiy ta’minot",
+   "Instrumental dasturiy ta’minot",
+   "Xizmatchi dasturiy ta’minot"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 37,
+  "savol": "Dasturlash tillari va kompilyatorlar qaysi turga kiradi?",
+  "variantlar": [
+   "Instrumental dasturiy ta’minotga",
+   "Amaliy maxsus dasturiy ta’minotga",
+   "Tizimli bazaviy dasturiy ta’minotga",
+   "Matnli tahrir dasturiy ta’minotga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 38,
+  "savol": "Instrumental dasturiy ta’minot nima uchun xizmat qiladi?",
+  "variantlar": [
+   "Yangi dasturlar yaratishga",
+   "Matn hujjatlarini tahrirlashga",
+   "Jadval hisoblarini bajarishga",
+   "Rasmlarni qayta ishlashga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 39,
+  "savol": "Operatsion tizimning asosiy vazifasi nimadan iborat?",
+  "variantlar": [
+   "Qurilmalar ishini boshqarish",
+   "Soliq hisobini mustaqil yuritish",
+   "Biznes rejalarini batafsil tuzish",
+   "Reklama matnini mustaqil yaratish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 40,
+  "savol": "Linux qanday dasturiy mahsulot hisoblanadi?",
+  "variantlar": [
+   "Operatsion tizim turi",
+   "Jadval muharriri turi",
+   "Grafik muharrir turi",
+   "Antivirus dasturi turi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 41,
+  "savol": "Pullik va to‘liq huquqli dasturlar qanday nomlanadi?",
+  "variantlar": [
+   "Tijorat dasturlari",
+   "Bepul dasturlar",
+   "Sinov dasturlari",
+   "Erkin dasturlar"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 42,
+  "savol": "Freeware turkumidagi dasturlar qanday tarqatiladi?",
+  "variantlar": [
+   "Mutlaqo bepul tarzda",
+   "Yillik to‘lov asosida",
+   "Faqat sinov muddatiga",
+   "Litsenziya sotib olinib"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 43,
+  "savol": "Shareware dasturlarining asosiy xususiyati nima?",
+  "variantlar": [
+   "Sinov muddati belgilanishi",
+   "Manba kodi ochiqligi",
+   "Mutlaqo bepul tarqalishi",
+   "Yillik to‘lov olinmasligi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 44,
+  "savol": "Ochiq kodli dasturlarning asosiy belgisi nimada?",
+  "variantlar": [
+   "Manba kodining ochiqligida",
+   "Litsenziya narxi qimmatligida",
+   "Sinov muddati qisqaligida",
+   "Foydalanuvchilar soni chekligida"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 45,
+  "savol": "GPL qisqartmasi qanday litsenziyani bildiradi?",
+  "variantlar": [
+   "Umumiy ommaviy litsenziyani",
+   "Shaxsiy tijorat litsenziyasini",
+   "Vaqtinchalik sinov litsenziyasini",
+   "Korporativ yillik litsenziyani"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 46,
+  "savol": "GPL litsenziyasi foydalanuvchiga nimani kafolatlaydi?",
+  "variantlar": [
+   "Dasturni erkin tarqatishni",
+   "Dastur narxini oshirishni",
+   "Manba kodini yopishni",
+   "Sotuvni cheklab qo‘yishni"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 47,
+  "savol": "Microsoft Office ning ochiq kodli muqobili qaysi?",
+  "variantlar": [
+   "LibreOffice dastur paketi",
+   "Adobe grafik dastur paketi",
+   "Windows tizimli dastur paketi",
+   "Oracle server dastur paketi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 48,
+  "savol": "Adobe Photoshop ning ochiq kodli muqobili qaysi?",
+  "variantlar": [
+   "GIMP grafik muharriri",
+   "Excel jadval muharriri",
+   "Word matn muharriri",
+   "Access baza muharriri"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 49,
+  "savol": "Windows tizimining ochiq kodli muqobili qaysi?",
+  "variantlar": [
+   "Linux operatsion tizimi",
+   "macOS operatsion tizimi",
+   "Android ilovalar tizimi",
+   "Oracle ma’lumotlar tizimi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 50,
+  "savol": "Dasturdan foydalanish huquqini beruvchi hujjat qanday nomlanadi?",
+  "variantlar": [
+   "Litsenziya shartnomasi",
+   "Kafolat xati nusxasi",
+   "Texnik pasport varaqasi",
+   "Buyurtma blankasi nusxasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 51,
+  "savol": "MS Word qanday dastur turiga kiradi?",
+  "variantlar": [
+   "Matn muharriri",
+   "Jadval muharriri",
+   "Grafik muharriri",
+   "Tarmoq brauzeri"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 52,
+  "savol": "Matn ko‘rinishini saqlaydigan tayyor to‘plam nima deb ataladi?",
+  "variantlar": [
+   "Uslublar to‘plami",
+   "Kolontitul maydoni",
+   "Mundarija ro‘yxati",
+   "Xatboshi oralig‘i"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 53,
+  "savol": "Avtomatik mundarija tuzish uchun matnga nima qo‘llanadi?",
+  "variantlar": [
+   "Sarlavha uslublari",
+   "Jadval chegaralari",
+   "Kolontitul raqami",
+   "Ro‘yxat belgilari"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 54,
+  "savol": "“Table of Contents” atamasining o‘zbekcha muqobili qaysi?",
+  "variantlar": [
+   "Hujjat mundarijasi",
+   "Sahifa kolontituli",
+   "Hujjat uslublari",
+   "Matn xatboshisi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 55,
+  "savol": "Sahifaning yuqori va pastki qismidagi takrorlanuvchi yozuv nima?",
+  "variantlar": [
+   "Kolontitul matni",
+   "Mundarija bandi",
+   "Xatboshi belgisi",
+   "Izoh maydoni"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 56,
+  "savol": "MS Word hujjatining asosiy fayl formati qaysi?",
+  "variantlar": [
+   "DOCX formati",
+   "XLSX formati",
+   "PPTX formati",
+   "MDB formati"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 57,
+  "savol": "O‘zgartirilmaydigan ko‘rinishda tarqatish uchun qaysi format qulay?",
+  "variantlar": [
+   "PDF formati",
+   "TXT formati",
+   "CSV formati",
+   "RTF formati"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 58,
+  "savol": "Bir xil xatni ko‘p manzilga tayyorlash amali qanday ataladi?",
+  "variantlar": [
+   "Pochta birlashtirish",
+   "Hujjatni himoyalash",
+   "Hujjatni nusxalash",
+   "Hujjatni formatlash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 59,
+  "savol": "Birlashtirishda manzillar ro‘yxati qaysi faylda saqlanadi?",
+  "variantlar": [
+   "Ma’lumotlar manbasida",
+   "Uslublar maxsus jadvalida",
+   "Kolontitul yuqori qismida",
+   "Mundarija ichki bandida"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 60,
+  "savol": "Hujjatni parol bilan yopish amali qanday nomlanadi?",
+  "variantlar": [
+   "Hujjatni himoyalash",
+   "Hujjatni nusxalash",
+   "Hujjatni saralash",
+   "Hujjatni ko‘chirish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 61,
+  "savol": "Word hujjatida sonlarni taqqoslab ko‘rsatish uchun nima qo‘yiladi?",
+  "variantlar": [
+   "Ustunli diagramma",
+   "Sahifa kolontituli",
+   "Hujjat mundarijasi",
+   "Matn xatboshisi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 62,
+  "savol": "Word da sahifa raqamlari qaysi menyu orqali qo‘yiladi?",
+  "variantlar": [
+   "Insert menyusi",
+   "Review menyusi",
+   "Design menyusi",
+   "Layout menyusi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 63,
+  "savol": "Word hujjatida rasm o‘lchamini o‘zgartirish uchun nima ishlatiladi?",
+  "variantlar": [
+   "Burchak markerlari",
+   "Kolontitul chizig‘i",
+   "Jadval chegaralari",
+   "Sahifa raqamlari"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 64,
+  "savol": "Jadvalning ikki katagini bitta katakka aylantirish amali nima?",
+  "variantlar": [
+   "Kataklarni birlashtirish",
+   "Kataklarni teng ajratish",
+   "Kataklarni qayta formatlash",
+   "Kataklarni tezda nusxalash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 65,
+  "savol": "Iqtisodiy hujjatning rasmiy rekvizitlariga nima kiradi?",
+  "variantlar": [
+   "Tashkilot nomi",
+   "Diagramma turi",
+   "Uslublar paneli",
+   "Sahifa chegarasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 66,
+  "savol": "Matnni faqat o‘ng chetga tekislash qanday nomlanadi?",
+  "variantlar": [
+   "O‘ngga tekislash",
+   "Chapga tekislash",
+   "Markazga tekislash",
+   "Kenglikka tekislash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 67,
+  "savol": "Hujjatda yangi sahifani majburiy boshlash uchun nima qo‘yiladi?",
+  "variantlar": [
+   "Sahifa uzilishi",
+   "Ustun chegarasi",
+   "Jadval sarlavhasi",
+   "Matn xatboshisi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 68,
+  "savol": "Sarlavhalar o‘zgarganda mundarija bilan nima qilish kerak?",
+  "variantlar": [
+   "Mundarijani yangilash",
+   "Mundarijani o‘chirish",
+   "Mundarijani nusxalash",
+   "Mundarijani himoyalash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 69,
+  "savol": "Iqtisodiy hisobotni chop etishdan oldin qaysi rejim ishlatiladi?",
+  "variantlar": [
+   "Oldindan ko‘rish",
+   "Tahrirlash rejimi",
+   "Himoyalash rejimi",
+   "Birlashtirish rejimi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 70,
+  "savol": "Word hujjatiga izoh qoldirish uchun qaysi vosita ishlatiladi?",
+  "variantlar": [
+   "Sharhlar vositasi",
+   "Uslublar vositasi",
+   "Mundarija vositasi",
+   "Diagramma vositasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 71,
+  "savol": "Quyidagi formatlardan qaysi biri Word hujjatining eski formati?",
+  "variantlar": [
+   "DOC formati",
+   "XLS formati",
+   "PPT formati",
+   "DBF formati"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 72,
+  "savol": "Hujjatni faqat o‘qish uchun ochish nimani ta’minlaydi?",
+  "variantlar": [
+   "Tahrirni cheklashni",
+   "Matnni formatlashni",
+   "Sahifani raqamlashni",
+   "Jadvalni nusxalashni"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 73,
+  "savol": "Rasm ostiga yozilgan tushuntirish yozuvi qanday nomlanadi?",
+  "variantlar": [
+   "Rasm nomlanishi",
+   "Rasm chegarasi",
+   "Rasm o‘lchami",
+   "Rasm ramkasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 74,
+  "savol": "Word shablon faylining kengaytmasi qaysi?",
+  "variantlar": [
+   "DOTX kengaytmasi",
+   "XLTX kengaytmasi",
+   "POTX kengaytmasi",
+   "PPSX kengaytmasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 75,
+  "savol": "Excel varag‘ida qator va ustun kesishgan joy nima?",
+  "variantlar": [
+   "Jadval katagi",
+   "Jadval ustuni",
+   "Ishchi varaqcha",
+   "Kataklar bloki"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 76,
+  "savol": "Qo‘shni kataklardan tuzilgan guruh qanday nomlanadi?",
+  "variantlar": [
+   "Kataklar diapazoni",
+   "Kataklar uslubi",
+   "Varaqlar ro‘yxati",
+   "Formulalar qatori"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 77,
+  "savol": "Excel ishchi kitobi qaysi qismlardan tashkil topadi?",
+  "variantlar": [
+   "Ishchi varaqlardan",
+   "Ishchi uslublardan",
+   "Ishchi izohlardan",
+   "Ishchi ramkalardan"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 78,
+  "savol": "A1 ko‘rinishidagi murojaat qanday murojaat hisoblanadi?",
+  "variantlar": [
+   "Nisbiy murojaat",
+   "Absolyut murojaat",
+   "Aralash murojaat",
+   "Tashqi murojaat"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 79,
+  "savol": "$A$1 ko‘rinishidagi murojaat qanday ataladi?",
+  "variantlar": [
+   "Absolyut murojaat",
+   "Nisbiy murojaat",
+   "Aralash murojaat",
+   "Nomli murojaat"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 80,
+  "savol": "Absolyut murojaatda qaysi belgi qo‘yiladi?",
+  "variantlar": [
+   "Dollar belgisi",
+   "Foiz belgisi",
+   "Yulduz belgisi",
+   "Qavs belgisi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 81,
+  "savol": "Excel katagida formula qaysi belgidan boshlanadi?",
+  "variantlar": [
+   "Tenglik belgisidan",
+   "Qavs belgisidan",
+   "Nuqta belgisidan",
+   "Foiz belgisidan"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 82,
+  "savol": "SUM funksiyasi qanday natija beradi?",
+  "variantlar": [
+   "Sonlar yig‘indisini",
+   "Sonlar o‘rtachasini",
+   "Kataklar sonini",
+   "Matnlar uzunligini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 83,
+  "savol": "AVERAGE funksiyasi qaysi ko‘rsatkichni hisoblaydi?",
+  "variantlar": [
+   "Sonlar o‘rtachasini",
+   "Sonlar yig‘indisini",
+   "Qiymatlar sonini",
+   "Sonlar ko‘paytmasini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 84,
+  "savol": "MIN funksiyasi qaysi qiymatni qaytaradi?",
+  "variantlar": [
+   "Eng kichik qiymatni",
+   "Eng katta qiymatni",
+   "Eng oxirgi qiymatni",
+   "Eng birinchi qiymatni"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 85,
+  "savol": "MAX funksiyasi qaysi qiymatni qaytaradi?",
+  "variantlar": [
+   "Eng katta qiymatni",
+   "Eng kichik qiymatni",
+   "Eng birinchi qiymatni",
+   "Eng oxirgi qiymatni"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 86,
+  "savol": "COUNT funksiyasi diapazonda nimani sanaydi?",
+  "variantlar": [
+   "Sonli kataklar sonini",
+   "Bo‘sh kataklar sonini",
+   "Matnli kataklar nomini",
+   "Barcha varaqlar sonini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 87,
+  "savol": "IF funksiyasi qanday vazifani bajaradi?",
+  "variantlar": [
+   "Shartni tekshiradi",
+   "Sonlarni qo‘shadi",
+   "Kataklarni sanaydi",
+   "Matnni birlashtiradi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 88,
+  "savol": "VLOOKUP funksiyasi jadvalda qiymatni qanday izlaydi?",
+  "variantlar": [
+   "Vertikal yo‘nalishda",
+   "Gorizontal yo‘nalishda",
+   "Diagonal yo‘nalishda",
+   "Tasodifiy yo‘nalishda"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 89,
+  "savol": "PMT funksiyasi kredit bo‘yicha nimani hisoblaydi?",
+  "variantlar": [
+   "Davriy to‘lov miqdorini",
+   "Kelgusi qiymat miqdorini",
+   "Hozirgi qiymat miqdorini",
+   "Foyda normasi miqdorini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 90,
+  "savol": "FV funksiyasi qaysi qiymatni topadi?",
+  "variantlar": [
+   "Kelgusi qiymatni",
+   "Hozirgi qiymatni",
+   "Davriy to‘lovni",
+   "Foyda normasini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 91,
+  "savol": "PV funksiyasi investitsiyada nimani aniqlaydi?",
+  "variantlar": [
+   "Hozirgi qiymatni",
+   "Kelgusi qiymatni",
+   "Davriy to‘lovni",
+   "Foiz stavkasini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 92,
+  "savol": "NPV funksiyasi qaysi ko‘rsatkichni hisoblaydi?",
+  "variantlar": [
+   "Sof joriy qiymatni",
+   "Ichki foyda normasini",
+   "Davriy to‘lov summasini",
+   "Yillik soliq summasini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 93,
+  "savol": "IRR funksiyasi qaysi ko‘rsatkichni topadi?",
+  "variantlar": [
+   "Ichki foyda normasini",
+   "Sof joriy qiymatni",
+   "Davriy to‘lov summasini",
+   "Yillik soliq summasini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 94,
+  "savol": "Ma’lumotlarni o‘sish tartibida joylash amali nima?",
+  "variantlar": [
+   "Ma’lumotlarni saralash",
+   "Ma’lumotlarni filtrlash",
+   "Ma’lumotlarni himoyalash",
+   "Ma’lumotlarni nusxalash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 95,
+  "savol": "Faqat kerakli yozuvlarni ko‘rsatish amali qanday ataladi?",
+  "variantlar": [
+   "Ma’lumotlarni filtrlash",
+   "Ma’lumotlarni saralash",
+   "Ma’lumotlarni raqamlash",
+   "Ma’lumotlarni nusxalash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 96,
+  "savol": "Shartga mos kataklarni avtomatik bo‘yash qanday nomlanadi?",
+  "variantlar": [
+   "Shartli formatlash",
+   "Avtomatik saralash",
+   "Oddiy filtrlash",
+   "Shartli raqamlash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 97,
+  "savol": "Katta jadvalni tez jamlash uchun qaysi vosita ishlatiladi?",
+  "variantlar": [
+   "Jamlama jadval",
+   "Shartli formatlash",
+   "Avtomatik saralash",
+   "Oddiy filtrlash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 98,
+  "savol": "Bir nechta tovar hajmini taqqoslash uchun qaysi diagramma mos?",
+  "variantlar": [
+   "Ustunli diagramma",
+   "Doiraviy diagramma",
+   "Chiziqli diagramma",
+   "Nuqtali diagramma"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 99,
+  "savol": "Ulushlarni foizda ko‘rsatish uchun qaysi diagramma qulay?",
+  "variantlar": [
+   "Doiraviy diagramma",
+   "Ustunli diagramma",
+   "Chiziqli diagramma",
+   "Nuqtali diagramma"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 100,
+  "savol": "Vaqt bo‘yicha o‘zgarishni ko‘rsatishda qaysi diagramma mos?",
+  "variantlar": [
+   "Chiziqli diagramma",
+   "Doiraviy diagramma",
+   "Ustunli diagramma",
+   "Halqa diagrammasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 101,
+  "savol": "Microsoft paketidagi taqdimot tayyorlash dasturi qaysi?",
+  "variantlar": [
+   "Microsoft PowerPoint",
+   "Microsoft Publisher",
+   "Microsoft OneNote",
+   "Microsoft Outlook"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 102,
+  "savol": "Google xizmatlaridagi taqdimot muharriri qanday nomlanadi?",
+  "variantlar": [
+   "Google Slides",
+   "Google Sheets",
+   "Google Forms",
+   "Google Keep"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 103,
+  "savol": "Cheksiz kanvas va zoom asosida ishlovchi xizmat qaysi?",
+  "variantlar": [
+   "Prezi platformasi",
+   "Canva platformasi",
+   "Slides platformasi",
+   "Keynote platformasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 104,
+  "savol": "Canva xizmatining asosiy imkoniyati nimadan iborat?",
+  "variantlar": [
+   "Tayyor dizayn shablonlari",
+   "Tarmoq paketlari tahlili",
+   "Elektron jadval formulasi",
+   "Mantiqiy so‘rovlar tuzilmasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 105,
+  "savol": "Prezi taqdimoti qanday tamoyilga asoslangan?",
+  "variantlar": [
+   "Cheksiz kanvas va zoom",
+   "Ketma-ket slayd varaqlari",
+   "Jadval katakchalari tahriri",
+   "Matnli hujjat sahifalari"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 106,
+  "savol": "PowerPoint taqdimotining standart fayl kengaytmasi qaysi?",
+  "variantlar": [
+   ".pptx formati",
+   ".docx formati",
+   ".xlsx formati",
+   ".accdb formati"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 107,
+  "savol": "Onlayn taqdimot xizmatlarining asosiy afzalligi nimada?",
+  "variantlar": [
+   "Birgalikda onlayn tahrirlash",
+   "Ovozli telefon aloqasini o‘rnatish",
+   "Mahalliy diskda majburiy saqlash",
+   "Qog‘ozli nusxa chiqarish imkoni"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 108,
+  "savol": "Keynote taqdimot dasturi qaysi tizim uchun yaratilgan?",
+  "variantlar": [
+   "Apple macOS tizimi",
+   "Google Android tizimi",
+   "Linux Ubuntu tizimi",
+   "Symbian mobil tizimi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 109,
+  "savol": "10-20-30 qoidasiga ko‘ra slaydlar soni qancha bo‘ladi?",
+  "variantlar": [
+   "10 slayd",
+   "20 slayd",
+   "30 slayd",
+   "40 slayd"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 110,
+  "savol": "10-20-30 qoidasiga ko‘ra taqdimot davomiyligi qancha?",
+  "variantlar": [
+   "20 daqiqa",
+   "10 daqiqa",
+   "30 daqiqa",
+   "40 daqiqa"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 111,
+  "savol": "10-20-30 qoidasiga ko‘ra shrift o‘lchami qanday bo‘ladi?",
+  "variantlar": [
+   "30 punkt shrift",
+   "10 punkt shrift",
+   "20 punkt shrift",
+   "14 punkt shrift"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 112,
+  "savol": "Slaydga matn joylashtirishda qanday shakl tavsiya etiladi?",
+  "variantlar": [
+   "Qisqa tezis shaklida",
+   "To‘liq matn ko‘rinishida",
+   "Uzun iqtiboslar bilan",
+   "Batafsil izoh tarzida"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 113,
+  "savol": "Slayd maketi (layout) nimani belgilaydi?",
+  "variantlar": [
+   "Slayddagi obyektlar joylashuvi",
+   "Taqdimotdagi slaydlar soni",
+   "Animatsiya davomiyligi vaqti",
+   "Fayl saqlash formati turi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 114,
+  "savol": "Slaydlar almashinuvida qo‘llanadigan effekt qanday ataladi?",
+  "variantlar": [
+   "O‘tish effekti",
+   "Animatsiya effekti",
+   "Gipermatn havolasi",
+   "Maket shabloni"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 115,
+  "savol": "Slaydga qo‘shiladigan ovoz va video nima deb ataladi?",
+  "variantlar": [
+   "Multimedia elementlari",
+   "Gipermatn havolalari",
+   "Dizayn shablonlari",
+   "O‘tish effektlari"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 116,
+  "savol": "Taqdimotni faqat namoyish rejimida ochuvchi format qaysi?",
+  "variantlar": [
+   ".ppsx formati",
+   ".pptx formati",
+   ".potx formati",
+   ".pdf formati"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 117,
+  "savol": "Slaydda rang tanlashda qanday tavsiya beriladi?",
+  "variantlar": [
+   "Cheklangan rang gammasi",
+   "Har xil yorqin ranglar",
+   "Ko‘p rangli naqshlar",
+   "Fonda rangli suratlar"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 118,
+  "savol": "Taqdimotni himoya qilishda nimaga alohida e’tibor beriladi?",
+  "variantlar": [
+   "Belgilangan vaqtga rioya",
+   "Slaydlarni to‘liq o‘qish",
+   "Matnni yoddan aytish",
+   "Jadvallarni ko‘paytirish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 119,
+  "savol": "LAN qisqartmasi qanday tarmoqni bildiradi?",
+  "variantlar": [
+   "Lokal hududiy tarmoq",
+   "Shahar hududiy tarmoq",
+   "Global hududiy tarmoq",
+   "Simsiz shaxsiy tarmoq"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 120,
+  "savol": "WAN qisqartmasi qanday tarmoqni bildiradi?",
+  "variantlar": [
+   "Keng hududli tarmoq",
+   "Lokal hududli tarmoq",
+   "Shahar hududli tarmoq",
+   "Shaxsiy hududli tarmoq"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 121,
+  "savol": "MAN tarmog‘i qaysi hududni qamrab oladi?",
+  "variantlar": [
+   "Bitta shahar hududini",
+   "Bitta bino xonasini",
+   "Butun dunyo hududini",
+   "Bitta ish stolini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 122,
+  "savol": "Qurilmalar markaziy qurilmaga ulanadigan topologiya qanday ataladi?",
+  "variantlar": [
+   "Yulduz topologiyasi",
+   "Halqa topologiyasi",
+   "Shina topologiyasi",
+   "Daraxt topologiyasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 123,
+  "savol": "Qurilmalar bitta umumiy kabelga ulanadigan topologiya qaysi?",
+  "variantlar": [
+   "Shina topologiyasi",
+   "Halqa topologiyasi",
+   "Yulduz topologiyasi",
+   "Panjara topologiyasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 124,
+  "savol": "Internetga ulanish xizmatini ko‘rsatuvchi tashkilot qanday ataladi?",
+  "variantlar": [
+   "Internet provayderi",
+   "Domen registratori",
+   "Tarmoq administratori",
+   "Server dasturchisi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 125,
+  "savol": "Tarmoqdagi qurilmaning mantiqiy raqamli manzili qanday ataladi?",
+  "variantlar": [
+   "Tarmoq IP-manzili",
+   "Tarmoq domen nomi",
+   "Tarmoq URL havolasi",
+   "Tarmoq MAC raqami"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 126,
+  "savol": "DNS tizimining asosiy vazifasi nimadan iborat?",
+  "variantlar": [
+   "Domen nomini IP-manzilga moslash",
+   "Elektron xatni serverga jo‘natish",
+   "Veb-sahifani brauzerda tahrirlash",
+   "Faylni serverga arxivlab yuklash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 127,
+  "savol": "URL manzilidagi “https” qismi nimani bildiradi?",
+  "variantlar": [
+   "Uzatish protokoli turini",
+   "Server domen nomini",
+   "Sahifa fayl nomini",
+   "Qidiruv so‘rovi matnini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 128,
+  "savol": "HTTPS protokoli HTTP dan nimasi bilan farq qiladi?",
+  "variantlar": [
+   "Ma’lumotni shifrlashi bilan",
+   "Ma’lumotni arxivlashi bilan",
+   "Ma’lumotni saralashi bilan",
+   "Ma’lumotni nusxalashi bilan"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 129,
+  "savol": "Veb-sahifalarni ko‘rish uchun qanday dastur kerak?",
+  "variantlar": [
+   "Veb-brauzer dasturi",
+   "Matn muharriri dasturi",
+   "Arxivlovchi dasturi",
+   "Antivirus dasturi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 130,
+  "savol": "Quyidagilardan qaysi biri veb-brauzer hisoblanadi?",
+  "variantlar": [
+   "Google Chrome brauzeri",
+   "Microsoft Access dasturi",
+   "Adobe Reader dasturi",
+   "Total Commander dasturi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 131,
+  "savol": "Internetda ma’lumot uzatish qaysi protokollarga asoslanadi?",
+  "variantlar": [
+   "TCP/IP protokollar to‘plami",
+   "SQL so‘rov buyruqlar to‘plami",
+   "HTML sahifa teglari to‘plami",
+   "CSS bezak uslublar to‘plami"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 132,
+  "savol": "Simsiz lokal tarmoq texnologiyasi qanday ataladi?",
+  "variantlar": [
+   "Wi-Fi texnologiyasi",
+   "Ethernet texnologiyasi",
+   "Bluetooth texnologiyasi",
+   "Infraqizil texnologiya"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 133,
+  "savol": "Veb-sahifalarni yaratishda qaysi belgilash tili ishlatiladi?",
+  "variantlar": [
+   "HTML belgilash tili",
+   "SQL so‘rovlar tili",
+   "Pascal dasturlash tili",
+   "Prolog mantiq tili"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 134,
+  "savol": "Bitta domen ostidagi bog‘langan sahifalar majmui nima?",
+  "variantlar": [
+   "Yaxlit veb-sayt",
+   "Yakka veb-sahifa",
+   "Elektron pochta",
+   "Qidiruv tizimi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 135,
+  "savol": "HTML hujjatning asosiy tarkibiy qismi nima deb ataladi?",
+  "variantlar": [
+   "HTML teglari",
+   "SQL jadvallari",
+   "CSS fayllari",
+   "PHP sinflari"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 136,
+  "savol": "Web 2.0 tushunchasi avvalo nimani ifodalaydi?",
+  "variantlar": [
+   "Foydalanuvchi yaratgan kontent",
+   "Statik veb-sahifalar majmui",
+   "Mahalliy tarmoq xizmatlari majmui",
+   "Matnli brauzerlar dastlabki davri"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 137,
+  "savol": "Web 2.0 xizmatlariga nimalar misol bo‘ladi?",
+  "variantlar": [
+   "Ijtimoiy tarmoq saytlari",
+   "Matnli konsol buyruqlari",
+   "Statik katalog sahifalari",
+   "Mahalliy disk papkalari"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 138,
+  "savol": "Veb-saytning birinchi, asosiy sahifasi qanday ataladi?",
+  "variantlar": [
+   "Saytning bosh sahifasi",
+   "Saytning ichki havolasi",
+   "Saytning yon paneli",
+   "Saytning quyi menyusi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 139,
+  "savol": "Veb-saytni Internetda joylashtirish xizmati qanday ataladi?",
+  "variantlar": [
+   "Xosting xizmati",
+   "Domen xizmati",
+   "Pochta xizmati",
+   "Qidiruv xizmati"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 140,
+  "savol": "Quyidagilardan qaysi biri qidiruv tizimi hisoblanadi?",
+  "variantlar": [
+   "Google qidiruv tizimi",
+   "Outlook pochta mijozi",
+   "Windows operatsion tizimi",
+   "Photoshop grafik dasturi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 141,
+  "savol": "Qidiruvda aniq iborani izlash uchun qanday belgi qo‘yiladi?",
+  "variantlar": [
+   "Qo‘shtirnoq belgisi",
+   "Yulduzcha belgisi",
+   "Qavslar belgisi",
+   "Chiziqcha belgisi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 142,
+  "savol": "Qidiruvni bitta sayt bilan chegaralovchi operator qaysi?",
+  "variantlar": [
+   "site: operatori",
+   "link: operatori",
+   "file: operatori",
+   "page: operatori"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 143,
+  "savol": "Qidiruv so‘rovidan biror so‘zni chiqarib tashlash uchun nima qo‘yiladi?",
+  "variantlar": [
+   "So‘z oldiga minus",
+   "So‘z oldiga plyus",
+   "So‘z oldiga nuqta",
+   "So‘z oldiga vergul"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 144,
+  "savol": "Samarali qidiruvning asosiy sharti nimadan iborat?",
+  "variantlar": [
+   "Aniq kalit so‘zlar",
+   "Uzun savol gaplari",
+   "Ko‘p sahifa ochish",
+   "Tasodifiy so‘z tanlash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 145,
+  "savol": "Elektron xatni jo‘natish uchun qaysi protokol ishlatiladi?",
+  "variantlar": [
+   "SMTP protokoli",
+   "POP3 protokoli",
+   "IMAP protokoli",
+   "HTTP protokoli"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 146,
+  "savol": "Xatlarni serverda saqlab ishlash imkonini beruvchi protokol qaysi?",
+  "variantlar": [
+   "IMAP protokoli",
+   "SMTP protokoli",
+   "POP3 protokoli",
+   "SNMP protokoli"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 147,
+  "savol": "POP3 protokoli xatlar bilan qanday ishlaydi?",
+  "variantlar": [
+   "Xatlarni kompyuterga yuklaydi",
+   "Xatlarni serverda saqlaydi",
+   "Xatlarni tarmoqqa tarqatadi",
+   "Xatlarni darhol shifrlaydi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 148,
+  "savol": "Elektron pochta manzilida qaysi belgi majburiy hisoblanadi?",
+  "variantlar": [
+   "Kuchukcha belgisi",
+   "Yulduzcha belgisi",
+   "Chiziqcha belgisi",
+   "Qavslar belgisi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 149,
+  "savol": "E-pochta etikasiga ko‘ra xatda nima bo‘lishi lozim?",
+  "variantlar": [
+   "Aniq mavzu satri",
+   "Faqat bosh harflar",
+   "Uzun matnli iqtibos",
+   "Ko‘plab ilova fayllar"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 150,
+  "savol": "Elektron pochta xizmatlaridan biri qaysi?",
+  "variantlar": [
+   "Gmail pochta xizmati",
+   "Chrome brauzer dasturi",
+   "Excel jadval muharriri",
+   "Zoom video xizmati"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 151,
+  "savol": "Ma’lumotlar bazasi deb nimaga aytiladi?",
+  "variantlar": [
+   "Tartiblangan ma’lumotlar to‘plami",
+   "Dasturlar tizimli umumiy to‘plami",
+   "Qurilmalar umumiy majmuasi",
+   "Tarmoqli aloqa qurilmalari majmui"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 152,
+  "savol": "Qaysi ma’lumotlar bazasi modeli daraxt shaklida tuziladi?",
+  "variantlar": [
+   "Iyerarxik model",
+   "Relyatsion model",
+   "Tarmoqli model",
+   "Matritsali model"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 153,
+  "savol": "Jadvallar asosida qurilgan ma’lumotlar bazasi modeli qaysi?",
+  "variantlar": [
+   "Relyatsion model",
+   "Iyerarxik model",
+   "Tarmoqli model",
+   "Matritsali model"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 154,
+  "savol": "Grafik tuzilmaga asoslangan va ko‘p bog‘lanishli model qaysi?",
+  "variantlar": [
+   "Tarmoqli model",
+   "Iyerarxik model",
+   "Relyatsion model",
+   "Matritsali model"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 155,
+  "savol": "Obyektga yo‘naltirilgan modelda ma’lumot qanday shaklda saqlanadi?",
+  "variantlar": [
+   "Obyektlar ko‘rinishida",
+   "Jadvallar ko‘rinishida",
+   "Daraxtlar ko‘rinishida",
+   "Ro‘yxatlar ko‘rinishida"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 156,
+  "savol": "Relyatsion jadvaldagi ustun nima deb ataladi?",
+  "variantlar": [
+   "Maydon yoki atribut",
+   "Yozuv yoki qator",
+   "Kalit yoki indeks",
+   "Jadval yoki fayl"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 157,
+  "savol": "Relyatsion jadvaldagi bitta satr nima deb ataladi?",
+  "variantlar": [
+   "Yozuv yoki kortej",
+   "Maydon yoki ustun",
+   "Kalit yoki indeks",
+   "Jadval yoki fayl"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 158,
+  "savol": "Jadvaldagi yozuvni yakka aniqlovchi maydon qanday ataladi?",
+  "variantlar": [
+   "Birlamchi kalit",
+   "Tashqi kalit",
+   "Oddiy maydon",
+   "Mantiqiy indeks"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 159,
+  "savol": "Boshqa jadval kalitiga murojaat qiluvchi maydon qanday ataladi?",
+  "variantlar": [
+   "Tashqi kalit",
+   "Oddiy indeks",
+   "Birlamchi kalit",
+   "Mantiqiy maydon"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 160,
+  "savol": "Relyatsion bazalarda eng ko‘p qo‘llanadigan bog‘lanish turi qaysi?",
+  "variantlar": [
+   "Bir ko‘pga bog‘lanish",
+   "Bir birga bog‘lanish",
+   "Ko‘p ko‘pga bog‘lanish",
+   "Ichki tashqi bog‘lanish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 161,
+  "savol": "Jadvallar orasidagi bog‘lanish nima orqali amalga oshiriladi?",
+  "variantlar": [
+   "Kalit maydonlar orqali",
+   "Jadval nomlari orqali",
+   "Yozuv sonlari orqali",
+   "Shakl oynalari orqali"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 162,
+  "savol": "MBBT qisqartmasi qanday ma’noni bildiradi?",
+  "variantlar": [
+   "Ma’lumotlar bazasini boshqarish tizimi",
+   "Ma’lumotlar bazasini bog‘lash tartibi",
+   "Ma’lumot birliklarini belgilash tizimi",
+   "Ma’lumotlar blokini birlashtirish tizimi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 163,
+  "savol": "Quyidagi dasturlardan qaysi biri MBBT hisoblanadi?",
+  "variantlar": [
+   "Microsoft Access",
+   "Microsoft Outlook",
+   "Adobe Photoshop",
+   "Windows Explorer"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 164,
+  "savol": "Erkin va ochiq kodli MBBT qaysilar hisoblanadi?",
+  "variantlar": [
+   "MySQL va PostgreSQL",
+   "Oracle va Informix",
+   "Access va FoxPro",
+   "Excel va Project"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 165,
+  "savol": "Yirik korporativ tizimlarda qaysi tijorat MBBT ishlatiladi?",
+  "variantlar": [
+   "Oracle Database",
+   "Access Database",
+   "SQLite Database",
+   "FoxPro Database"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 166,
+  "savol": "MS Access qaysi dasturiy paket tarkibiga kiradi?",
+  "variantlar": [
+   "Microsoft Office paketiga",
+   "Google Workspace paketiga",
+   "Adobe Creative paketiga",
+   "Open Graphics paketiga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 167,
+  "savol": "MBBT ning asosiy vazifasi nimadan iborat?",
+  "variantlar": [
+   "Ma’lumotlarni saqlash va boshqarish",
+   "Rasmlarni tahrirlash va saqlash",
+   "Tarmoqni sozlash va doimiy tekshirish",
+   "Matnlarni yozish va formatlash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 168,
+  "savol": "Bazadan kerakli ma’lumotni tanlab olish nima deb ataladi?",
+  "variantlar": [
+   "So‘rov yoki zapros",
+   "Shakl yoki forma",
+   "Hisobot yoki report",
+   "Jadval yoki tablitsa"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 169,
+  "savol": "SQL qisqartmasi qanday ma’noni bildiradi?",
+  "variantlar": [
+   "Strukturalashgan so‘rovlar tili",
+   "Standartlashgan qidiruv tili",
+   "Sinxronlashgan so‘rovlar tizimi",
+   "Soddalashgan ma’lumotlar tili"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 170,
+  "savol": "SQL da ma’lumotlarni tanlash uchun qaysi buyruq ishlatiladi?",
+  "variantlar": [
+   "SELECT buyrug‘i",
+   "INSERT buyrug‘i",
+   "UPDATE buyrug‘i",
+   "DELETE buyrug‘i"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 171,
+  "savol": "Jadvalga yangi yozuv qo‘shuvchi SQL buyrug‘i qaysi?",
+  "variantlar": [
+   "INSERT INTO",
+   "SELECT FROM",
+   "UPDATE SET",
+   "DELETE FROM"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 172,
+  "savol": "Jadvaldagi mavjud ma’lumotni o‘zgartiruvchi buyruq qaysi?",
+  "variantlar": [
+   "UPDATE buyrug‘i",
+   "INSERT buyrug‘i",
+   "SELECT buyrug‘i",
+   "CREATE buyrug‘i"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 173,
+  "savol": "Jadvaldan yozuvni o‘chirish uchun qaysi buyruq ishlatiladi?",
+  "variantlar": [
+   "DELETE buyrug‘i",
+   "UPDATE buyrug‘i",
+   "INSERT buyrug‘i",
+   "ALTER buyrug‘i"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 174,
+  "savol": "SELECT buyrug‘ida shart qaysi kalit so‘z bilan beriladi?",
+  "variantlar": [
+   "WHERE kalit so‘zi",
+   "ORDER kalit so‘zi",
+   "VALUES kalit so‘zi",
+   "TABLE kalit so‘zi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 175,
+  "savol": "Ma’lumot kiritish uchun mo‘ljallangan qulay oyna qanday ataladi?",
+  "variantlar": [
+   "Shakl yoki forma",
+   "Hisobot yoki report",
+   "So‘rov yoki filtr",
+   "Makros yoki modul"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 176,
+  "savol": "Chop etishga tayyor hujjat shaklida natija beruvchi obyekt qaysi?",
+  "variantlar": [
+   "Hisobot vositasi",
+   "So‘rov vositasi",
+   "Shakl vositasi",
+   "Makros vositasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 177,
+  "savol": "Big Data atamasining o‘zbekcha muqobili qaysi?",
+  "variantlar": [
+   "Katta hajmdagi ma’lumotlar",
+   "Kichik hajmdagi ma’lumotlar",
+   "Yopiq tuzilmali ma’lumotlar",
+   "Tarqalgan tarmoqli ma’lumotlar"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 178,
+  "savol": "Big Data ning “Volume” belgisi nimani anglatadi?",
+  "variantlar": [
+   "Ma’lumotlar hajmini",
+   "Ma’lumotlar tezligini",
+   "Ma’lumotlar turlarini",
+   "Ma’lumotlar manbasini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 179,
+  "savol": "Big Data ning “Velocity” belgisi nimani anglatadi?",
+  "variantlar": [
+   "Ma’lumotlar tezligini",
+   "Ma’lumotlar hajmini",
+   "Ma’lumotlar turlarini",
+   "Ma’lumotlar sifatini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 180,
+  "savol": "Big Data ning “Variety” belgisi nimani anglatadi?",
+  "variantlar": [
+   "Turlar xilma-xilligini",
+   "Yozuvlar yangilanishini",
+   "Jadvallar bog‘lanishini",
+   "Hisobotlar aniqligini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 181,
+  "savol": "Tahlil uchun yig‘ilgan yagona ma’lumotlar ombori qanday ataladi?",
+  "variantlar": [
+   "Data Warehouse",
+   "Data Recovery",
+   "Data Transfer",
+   "Data Protocol"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 182,
+  "savol": "Ma’lumotlar ombori ma’lumotlarni qaysi manbalardan yig‘adi?",
+  "variantlar": [
+   "Turli operatsion tizimlardan",
+   "Yagona matnli jadval faylidan",
+   "Faqat tashqi qattiq disklardan",
+   "Faqat bosma hisobotlardan"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 183,
+  "savol": "OLAP tizimlari asosan qanday vazifani bajaradi?",
+  "variantlar": [
+   "Ko‘p o‘lchovli tahlil",
+   "Oddiy matnli tahrir",
+   "Tez tarmoqli uzatish",
+   "Doimiy zaxira nusxalash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 184,
+  "savol": "Data Mining atamasi nimani bildiradi?",
+  "variantlar": [
+   "Ma’lumotlardan bilim qazib olish",
+   "Ma’lumotlarni tarmoqqa uzatib berish",
+   "Ma’lumotlarni diskka yozib qo‘yish",
+   "Ma’lumotlardan nusxa olib saqlash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 185,
+  "savol": "Biznes-tahlil (BI) vositalaridan biri qaysi?",
+  "variantlar": [
+   "Microsoft Power BI",
+   "Microsoft Office Word",
+   "Adobe Acrobat Reader",
+   "Corel Graphics Suite"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 186,
+  "savol": "Algoritm tushunchasi deb nimaga aytiladi?",
+  "variantlar": [
+   "Amallar aniq ketma-ketligi",
+   "Dasturlar umumiy to‘plami",
+   "Jadvallar bog‘langan tizimi",
+   "Buyruqlar tasodifiy tanlovi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 187,
+  "savol": "Algoritmning har bir qadami tushunarli bo‘lishi qaysi xossa?",
+  "variantlar": [
+   "Aniqlik xossasi",
+   "Diskretlik xossasi",
+   "Ommaviylik xossasi",
+   "Birlamchilik xossasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 188,
+  "savol": "Algoritmning alohida qadamlarga bo‘linishi qanday xossa?",
+  "variantlar": [
+   "Diskretlik xossasi",
+   "Ommaviylik xossasi",
+   "Natijaviylik xossasi",
+   "Cheklanganlik xossasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 189,
+  "savol": "Algoritmning bir turdagi masalalarga yaroqliligi qanday xossa?",
+  "variantlar": [
+   "Ommaviylik xossasi",
+   "Diskretlik xossasi",
+   "Natijaviylik xossasi",
+   "Tushunarlilik xossasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 190,
+  "savol": "Algoritm oxirida natija olinishi qanday xossa deb ataladi?",
+  "variantlar": [
+   "Natijaviylik xossasi",
+   "Diskretlik xossasi",
+   "Ommaviylik xossasi",
+   "Tushunarlilik xossasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 191,
+  "savol": "Amallar birin-ketin bajariladigan algoritm turi qaysi?",
+  "variantlar": [
+   "Chiziqli algoritm",
+   "Shartli algoritm",
+   "Tsiklik algoritm",
+   "Rekursiv algoritm"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 192,
+  "savol": "Shartga qarab yo‘l tanlovchi algoritm turi qanday ataladi?",
+  "variantlar": [
+   "Tarmoqlanuvchi algoritm",
+   "Takrorlanuvchi algoritm",
+   "Umumlashtiruvchi algoritm",
+   "Ketma-ketlashgan algoritm"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 193,
+  "savol": "Bir amal ko‘p marta bajariladigan algoritm turi qaysi?",
+  "variantlar": [
+   "Takrorlanuvchi algoritm",
+   "Tarmoqlanuvchi algoritm",
+   "Birlashtiruvchi algoritm",
+   "Umumlashtiruvchi algoritm"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 194,
+  "savol": "Blok-sxemada shart tekshirish qaysi shakl bilan tasvirlanadi?",
+  "variantlar": [
+   "Romb shakli bilan",
+   "Oval shakli bilan",
+   "Doira shakli bilan",
+   "Kvadrat shakli bilan"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 195,
+  "savol": "Blok-sxemada algoritm boshlanishi qaysi shakl bilan belgilanadi?",
+  "variantlar": [
+   "Oval shakli bilan",
+   "Romb shakli bilan",
+   "Doira shakli bilan",
+   "Kvadrat shakli bilan"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 196,
+  "savol": "Blok-sxemada hisoblash amali qaysi shakl bilan ko‘rsatiladi?",
+  "variantlar": [
+   "To‘rtburchak shakli",
+   "Parallelogramm shakli",
+   "Uchburchak shakli",
+   "Trapetsiya shakli"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 197,
+  "savol": "Quyidagi atamalardan qaysi biri dasturlash tili hisoblanadi?",
+  "variantlar": [
+   "Python tili",
+   "Access bazasi",
+   "Windows tizimi",
+   "Excel jadvali"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 198,
+  "savol": "VBA dasturlash tili asosan qaysi paketda ishlatiladi?",
+  "variantlar": [
+   "Microsoft Office paketida",
+   "Adobe Creative paketida",
+   "Google Android paketida",
+   "Open Source paketida"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 199,
+  "savol": "Dastur matnini butunligicha mashina tiliga o‘giruvchi vosita qaysi?",
+  "variantlar": [
+   "Kompilyator dasturi",
+   "Interpretator dasturi",
+   "Dispetcher dasturi",
+   "Konfigurator dasturi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 200,
+  "savol": "Dastur satrlarini ketma-ket tarjima qilib bajaruvchi vosita qaysi?",
+  "variantlar": [
+   "Interpretator dasturi",
+   "Kompilyator dasturi",
+   "Dispetcher dasturi",
+   "Konfigurator dasturi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 201,
+  "savol": "“Axborot tizimi” atamasi nimani anglatadi?",
+  "variantlar": [
+   "Ma’lumotlarni qayta ishlash majmuasi",
+   "Hujjatlarni saqlash shkafi tizimi",
+   "Kompyuterlarni ulash kabeli turi",
+   "Dasturlarni sinash muhiti vositasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 202,
+  "savol": "Boshqaruv darajalari bo‘yicha tasnifda eng yuqori daraja qaysi?",
+  "variantlar": [
+   "Strategik boshqaruv darajasi",
+   "Operativ boshqaruv darajasi",
+   "Texnik boshqaruv darajasi",
+   "Nazorat boshqaruv darajasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 203,
+  "savol": "Operativ darajadagi axborot tizimlari asosan nimani bajaradi?",
+  "variantlar": [
+   "Kundalik amallarni qayd etadi",
+   "Uzoq muddatli reja tuzadi",
+   "Yuqori rahbarga tahlil beradi",
+   "Yangi bilimlarni ishlab chiqadi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 204,
+  "savol": "Funksional belgisi bo‘yicha axborot tizimlari qanday ajratiladi?",
+  "variantlar": [
+   "Sohalar faoliyati turlari bo‘yicha",
+   "Texnik qurilma narxi bo‘yicha",
+   "Dastur yozilgan tili bo‘yicha",
+   "Xodimlar yoshi darajasi bo‘yicha"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 205,
+  "savol": "Axborot tizimida “apparat ta’minoti” nimani bildiradi?",
+  "variantlar": [
+   "Texnik qurilmalar majmuasi",
+   "Dasturiy mahsulotlar majmuasi",
+   "Huquqiy hujjatlar majmuasi",
+   "Xodimlar malakasi majmuasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 206,
+  "savol": "Korxonaning barcha bo‘limlarini qamrab oluvchi tizim qanday nomlanadi?",
+  "variantlar": [
+   "Integratsiyalashgan axborot tizimi",
+   "Mahalliy hisob-kitob yuritish tizimi",
+   "Alohida ofis dasturlari tizimi",
+   "Yakka foydalanuvchi ish tizimi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 207,
+  "savol": "Tasnifda “avtomatlashtirish darajasi” nimani ko‘rsatadi?",
+  "variantlar": [
+   "Inson aralashuvi ulushini",
+   "Ma’lumot hajmi o‘lchovini",
+   "Tarmoq tezligi darajasini",
+   "Dastur narxi miqdorini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 208,
+  "savol": "Axborot tizimining asosiy vazifasi nimadan iborat?",
+  "variantlar": [
+   "Boshqaruvni axborot bilan ta’minlash",
+   "Mahsulotni tashqi bozorga olib chiqish",
+   "Xodimlarni doimiy ishga qabul qilish",
+   "Binolarni qurib ishga tushirish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 209,
+  "savol": "Real vaqt tizimi boshqa tizimlardan nimasi bilan ajraladi?",
+  "variantlar": [
+   "Zudlik bilan javob berishi",
+   "Hisobotni yilda berishi",
+   "Ma’lumotni arxivda saqlashi",
+   "Hujjatni qog‘ozda chiqarishi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 210,
+  "savol": "ERP qisqartmasi o‘zbek tilida nimani anglatadi?",
+  "variantlar": [
+   "Korxona resurslarini rejalashtirish",
+   "Mijozlar bilan munosabatni boshqarish",
+   "Ta’minot zanjirini to‘liq boshqarish",
+   "Kadrlar faoliyatini doimiy boshqarish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 211,
+  "savol": "CRM tizimi asosan nimani boshqaradi?",
+  "variantlar": [
+   "Mijozlar bilan munosabatlarni",
+   "Omborlardagi tovar qoldig‘ini",
+   "Ishlab chiqarish quvvatini",
+   "Xodimlar mehnat unumdorligini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 212,
+  "savol": "DSS qisqartmasi qaysi iborani bildiradi?",
+  "variantlar": [
+   "Decision Support System",
+   "Data Storage Service",
+   "Digital Service Standard",
+   "Direct Sales System"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 213,
+  "savol": "MIS tizimi rahbariyat uchun nima tayyorlaydi?",
+  "variantlar": [
+   "Muntazam boshqaruv hisobotlarini",
+   "Yangi dasturiy modullarning kodini",
+   "Texnik qurilmalar chizmalarini",
+   "Mijozlar uchun reklama matnini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 214,
+  "savol": "OLTP tizimlari qanday amallarni bajaradi?",
+  "variantlar": [
+   "Kundalik tranzaksiyalarni qayd etish",
+   "Uzoq muddatli chuqur tahlil o‘tkazish",
+   "Murakkab bashoratlarni oldindan hisoblash",
+   "Strategik qarorlarni mustaqil tanlash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 215,
+  "savol": "SCM tizimi nimani boshqarish uchun qo‘llanadi?",
+  "variantlar": [
+   "Ta’minot zanjiri jarayonlarini",
+   "Mijozlar murojaatlari oqimini",
+   "Xodimlar malakasi oshishini",
+   "Buxgalteriya hisobi yozuvlarini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 216,
+  "savol": "HRM tizimi qaysi sohaga tegishli hisoblanadi?",
+  "variantlar": [
+   "Kadrlar resurslarini boshqarish",
+   "Moliyaviy oqimlarni boshqarish",
+   "Ishlab chiqarishni boshqarish",
+   "Transport yo‘llarini boshqarish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 217,
+  "savol": "ERP tizimining asosiy afzalligi sifatida nima ko‘rsatiladi?",
+  "variantlar": [
+   "Yagona ma’lumotlar bazasi",
+   "Alohida qog‘oz jurnallar",
+   "Faqat ombor hisoboti",
+   "Ko‘p nusxadagi hujjatlar"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 218,
+  "savol": "Mijozlar bazasi va sotuv tarixini yuritadigan tizim qaysi?",
+  "variantlar": [
+   "CRM tizimi",
+   "SCM tizimi",
+   "HRM tizimi",
+   "OLTP tizimi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 219,
+  "savol": "Qaysi tizim rahbarga muqobil variantlarni tanlashda yordam beradi?",
+  "variantlar": [
+   "DSS tizimi",
+   "OLTP tizimi",
+   "SCM tizimi",
+   "HRM tizimi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 220,
+  "savol": "Axborot tizimining hayotiy sikli qaysi bosqichdan boshlanadi?",
+  "variantlar": [
+   "Talablarni tahlil qilish",
+   "Tizimni joriy qilish",
+   "Dasturni sinab ko‘rish",
+   "Tizimni ishdan chiqarish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 221,
+  "savol": "“Texnik topshiriq” bosqichida asosan nima tayyorlanadi?",
+  "variantlar": [
+   "Tizimga qo‘yilgan talablar",
+   "Dasturning tayyor kodlari",
+   "Foydalanuvchi uchun qo‘llanma",
+   "Serverlarning texnik pasporti"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 222,
+  "savol": "“Joriy etish” bosqichida nima amalga oshiriladi?",
+  "variantlar": [
+   "Tizim amalda ishga tushiriladi",
+   "Talablar yangidan to‘planadi",
+   "Loyiha g‘oyasi tanlanadi",
+   "Hujjatlar arxivga topshiriladi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 223,
+  "savol": "Kaskadli modelning asosiy xususiyati nimada?",
+  "variantlar": [
+   "Bosqichlar ketma-ket bajariladi",
+   "Bosqichlar takror aylanadi",
+   "Bosqichlar birga boshlanadi",
+   "Bosqichlar tasodifiy tanlanadi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 224,
+  "savol": "Tizim ishga tushgandan keyingi bosqich qanday nomlanadi?",
+  "variantlar": [
+   "Texnik xizmat ko‘rsatish",
+   "Dastlabki talablar tahlili",
+   "Loyiha eskizini tuzish",
+   "Bozorni oldindan o‘rganish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 225,
+  "savol": "Loyihalashda prototip nima uchun yaratiladi?",
+  "variantlar": [
+   "Tizim namunasini ko‘rsatish",
+   "Xodimlar malakasini oshirish",
+   "Ma’lumotlarni zaxiralash",
+   "Qurilmalarni ta’mirlash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 226,
+  "savol": "Texnik-iqtisodiy asoslash bosqichida asosan nima baholanadi?",
+  "variantlar": [
+   "Loyiha foydasi va xarajati",
+   "Dastur kodining uslubi",
+   "Xodimlar ovqatlanish jadvali",
+   "Serverning tashqi ko‘rinishi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 227,
+  "savol": "Loyihalashda “TZ” qisqartmasi nimani bildiradi?",
+  "variantlar": [
+   "Texnik topshiriq",
+   "Tizimli tahlil",
+   "Tarmoq zaxirasi",
+   "Texnologik zanjir"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 228,
+  "savol": "“Elektron hukumat” tushunchasi nimani anglatadi?",
+  "variantlar": [
+   "Davlat xizmatlarini elektron ko‘rsatish",
+   "Xususiy do‘konlarni internetga ulash",
+   "Maktablarni kompyuter bilan jihozlash",
+   "Banklarni yagona tarmoqqa birlashtirish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 229,
+  "savol": "G2C modeli qaysi tomonlar o‘rtasidagi aloqani bildiradi?",
+  "variantlar": [
+   "Davlat va fuqaro",
+   "Davlat va biznes",
+   "Davlat va davlat",
+   "Davlat va xodim"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 230,
+  "savol": "G2B modeli qaysi sohaga qaratilgan?",
+  "variantlar": [
+   "Davlat va tadbirkorlik",
+   "Davlat va oddiy fuqarolar",
+   "Davlat va o‘z xodimlari",
+   "Davlat va umumiy maktablar"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 231,
+  "savol": "G2E modeli kimlar bilan o‘zaro aloqani ifodalaydi?",
+  "variantlar": [
+   "Davlat xizmatchilari bilan",
+   "Xorijiy investorlar bilan",
+   "Xususiy korxonalar bilan",
+   "Oddiy fuqarolar bilan"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 232,
+  "savol": "G2G modeli qanday aloqani ifodalaydi?",
+  "variantlar": [
+   "Idoralarning o‘zaro aloqasi",
+   "Fuqarolar bilan bevosita aloqasi",
+   "Tadbirkorlar bilan ishchi aloqasi",
+   "Xodimlar bilan ichki aloqasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 233,
+  "savol": "my.gov.uz portali qanday vazifani bajaradi?",
+  "variantlar": [
+   "Davlat xizmatlarini onlayn ko‘rsatadi",
+   "Soliq to‘lovlarini faqat hisoblaydi",
+   "Bank kartalarini masofadan chiqaradi",
+   "Oliy ta’lim darslarini o‘tkazadi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 234,
+  "savol": "Davlat xizmatlari markazlari asosan nima bilan shug‘ullanadi?",
+  "variantlar": [
+   "Xizmatlarni yagona joyda ko‘rsatish",
+   "Mahsulotlarni chakana savdoda sotish",
+   "Talabalarni amaliyotga yo‘naltirish",
+   "Kompyuterlarni ta’mirlashga qabul qilish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 235,
+  "savol": "Elektron raqamli imzo qanday vazifani bajaradi?",
+  "variantlar": [
+   "Hujjat egasini tasdiqlaydi",
+   "Hujjat hajmini kichraytiradi",
+   "Hujjat matnini tarjima qiladi",
+   "Hujjat nusxasini chop etadi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 236,
+  "savol": "“Identifikatsiya kaliti” nima uchun kerak bo‘ladi?",
+  "variantlar": [
+   "Foydalanuvchini aniqlash uchun",
+   "Fayllarni zichlashtirish uchun",
+   "Tarmoqni tezlashtirish uchun",
+   "Hujjatni bosib chiqarish uchun"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 237,
+  "savol": "ERI kalitini qaysi tashkilot rasmiy beradi?",
+  "variantlar": [
+   "Ro‘yxatga olish davlat markazi",
+   "Aloqa vazirligi bo‘limi",
+   "Bandlik agentligi markazi",
+   "Statistika qo‘mitasi bo‘limi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 238,
+  "savol": "Elektron hukumatning fuqaro uchun asosiy foydasi nimada?",
+  "variantlar": [
+   "Vaqt va xarajat tejalishi",
+   "Soliq stavkasi oshishi",
+   "Hujjat sonining ko‘payishi",
+   "Navbat vaqtining uzayishi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 239,
+  "savol": "“Bulutli texnologiya” tushunchasi nimani anglatadi?",
+  "variantlar": [
+   "Masofadagi serverlardan foydalanish",
+   "Mahalliy qattiq diskdan foydalanish",
+   "Qog‘oz arxividan bevosita foydalanish",
+   "Bitta shaxsiy kompyuterdan foydalanish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 240,
+  "savol": "Bulutli xizmatlarning asosiy afzalligi nimada?",
+  "variantlar": [
+   "Istalgan joydan kirish imkoni",
+   "Faqat ofisdan kirish imkoni",
+   "Doimiy qurilma sotib olish",
+   "Katta server xonasi kerakligi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 241,
+  "savol": "IaaS xizmat modeli nimani taqdim etadi?",
+  "variantlar": [
+   "Virtual infratuzilma resurslarini",
+   "Tayyor amaliy dastur to‘plamini",
+   "Dastur yaratish platformasini",
+   "Qog‘oz hisobot shakllarini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 242,
+  "savol": "SaaS modelida foydalanuvchi nimani oladi?",
+  "variantlar": [
+   "Tayyor amaliy dasturni",
+   "Bo‘sh virtual serverni",
+   "Dastur yaratish muhitini",
+   "Ma’lumot saqlash diskini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 243,
+  "savol": "PaaS modeli asosan kimga mo‘ljallangan?",
+  "variantlar": [
+   "Dastur ishlab chiquvchilarga",
+   "Ombor nazoratchi xodimlariga",
+   "Oddiy buxgalter xodimlariga",
+   "Maktab o‘qituvchi xodimlariga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 244,
+  "savol": "IaaS, PaaS va SaaS modellari orasidagi farq nimada?",
+  "variantlar": [
+   "Xizmat ko‘rsatish darajasida",
+   "Server joylashgan davlatda",
+   "Internet tezligi birligida",
+   "Foydalanuvchi yoshi guruhida"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 245,
+  "savol": "Ommaviy bulut qanday xususiyatga ega?",
+  "variantlar": [
+   "Barcha foydalanuvchilarga ochiq",
+   "Faqat bitta korxonaga tegishli",
+   "Ikki modelni birlashtirgan",
+   "Hech qanday tarmoqqa ulanmagan"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 246,
+  "savol": "Xususiy bulut asosan kimga xizmat qiladi?",
+  "variantlar": [
+   "Bitta tashkilotning o‘ziga",
+   "Barcha internet foydalanuvchilariga",
+   "Bir nechta davlat idorasiga",
+   "Faqat uy foydalanuvchilariga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 247,
+  "savol": "Gibrid bulut nimani o‘zida birlashtiradi?",
+  "variantlar": [
+   "Ommaviy va xususiy bulutni",
+   "Ikki xil tarmoq kabelini",
+   "Server va printer ishini",
+   "Disk va operativ xotirani"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 248,
+  "savol": "Virtualizatsiya nimani yaratishga xizmat qiladi?",
+  "variantlar": [
+   "Virtual mashinalar muhitini",
+   "Qog‘oz hujjatlar arxivini",
+   "Simli tarmoq kabelini",
+   "Mexanik qurilma korpusini"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 249,
+  "savol": "Google Drive, OneDrive va Dropbox qanday xizmatlar hisoblanadi?",
+  "variantlar": [
+   "Bulutda ma’lumot saqlash",
+   "Tarmoqda o‘yin o‘ynash",
+   "Hujjatni qog‘ozda chiqarish",
+   "Kompyuterni himoya qilish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 250,
+  "savol": "Hamkorlikda ishlash xizmatlari qanday imkoniyat beradi?",
+  "variantlar": [
+   "Hujjatni birgalikda tahrirlash",
+   "Hujjatni yolg‘iz tahrirlash",
+   "Hujjatni qog‘ozda ko‘chirish",
+   "Hujjatni arxivda saqlash"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 251,
+  "savol": "“Blokcheyn” atamasining o‘zbekcha ma’nosi qanday?",
+  "variantlar": [
+   "Bloklar zanjiri",
+   "Ochiq kalitlar",
+   "Markaziy server",
+   "Raqamli imzolar"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 252,
+  "savol": "Blokcheynda har bir blok oldingisiga nima orqali bog‘lanadi?",
+  "variantlar": [
+   "Xesh qiymati",
+   "Raqamli imzo",
+   "Vaqt belgisi",
+   "Ochiq kalit"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 253,
+  "savol": "Axborot tizimlarida DLT qisqartmasi nimani anglatadi?",
+  "variantlar": [
+   "Taqsimlangan reyestr texnologiyasi",
+   "Markazlashgan ma’lumotlar bazasi",
+   "Raqamli hujjat almashinuvi",
+   "Elektron to‘lovlar tizimlari"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 254,
+  "savol": "PoW konsensus mexanizmining o‘zbekcha nomi qanday?",
+  "variantlar": [
+   "Ishning isboti",
+   "Ulushning isboti",
+   "Vaqtning isboti",
+   "Hajmning isboti"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 255,
+  "savol": "PoS mexanizmida blok yaratuvchi nima asosida tanlanadi?",
+  "variantlar": [
+   "Egalik ulushi",
+   "Hisoblash quvvati",
+   "Tarmoq tezligi",
+   "Disk xotirasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 256,
+  "savol": "Blokcheynda xeshlash asosan nima uchun qo‘llaniladi?",
+  "variantlar": [
+   "Ma’lumot yaxlitligini tekshirish",
+   "Ma’lumot hajmini kamaytirish",
+   "Foydalanuvchi huquqini belgilash",
+   "Tarmoq tezligini oshirish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 257,
+  "savol": "Blokcheyn tarmog‘ining markazlashmaganligi aslida nimani bildiradi?",
+  "variantlar": [
+   "Yagona markazning yo‘qligi",
+   "Bitta serverda saqlanishi",
+   "Qog‘oz hujjatlarning yo‘qligi",
+   "Yuqori hisoblash tezligi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 258,
+  "savol": "Blokcheynga yozilgan ma’lumotning asosiy xususiyati qanday?",
+  "variantlar": [
+   "Keyin o‘zgartirib bo‘lmasligi",
+   "Oson tahrirlanib turishi",
+   "Tezda o‘chirib tashlanishi",
+   "Faqat administrator ko‘rishi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 259,
+  "savol": "Bitcoin tarmog‘i qaysi konsensus mexanizmidan foydalanadi?",
+  "variantlar": [
+   "Proof of Work",
+   "Proof of Stake",
+   "Proof of Space",
+   "Proof of Burn"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 260,
+  "savol": "Blokcheynda yangi blok yaratuvchi qatnashchilar qanday ataladi?",
+  "variantlar": [
+   "Mayner tugunlari",
+   "Mijoz ilovalari",
+   "Server adminlari",
+   "Tarmoq operatori"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 261,
+  "savol": "Blokcheyn ta’minot zanjirida nima uchun qo‘llaniladi?",
+  "variantlar": [
+   "Mahsulot yo‘lini kuzatish",
+   "Ish haqini hisoblash",
+   "Reklama matnini yozish",
+   "Omborni jihozlash ishlari"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 262,
+  "savol": "Ochiq blokcheyn tarmog‘iga kim ulanishi mumkin?",
+  "variantlar": [
+   "Istalgan foydalanuvchi",
+   "Tanlangan adminlar",
+   "Davlat tashkilotlari",
+   "Bank mutaxassislari"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 263,
+  "savol": "Blokcheynda tranzaksiyalar qaysi tuzilmada saqlanadi?",
+  "variantlar": [
+   "Bloklar ichida",
+   "Jadval ustunida",
+   "Papka tarkibida",
+   "Fayl oxirida"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 264,
+  "savol": "Smart-kontraktning oddiy shartnomadan asosiy farqi nimada?",
+  "variantlar": [
+   "Avtomatik bajarilishi",
+   "Qo‘lda tasdiqlanishi",
+   "Yiliga yangilanishi",
+   "Bankda saqlanishi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 265,
+  "savol": "Smart-kontraktlar birinchi bo‘lib qayerda keng tarqaldi?",
+  "variantlar": [
+   "Ethereum tarmog‘ida",
+   "Bitcoin tarmog‘ida",
+   "Litecoin tarmog‘ida",
+   "Monero tarmog‘ida"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 266,
+  "savol": "Kripto-hamyonning maxfiy kaliti nima uchun kerak?",
+  "variantlar": [
+   "Tranzaksiyani imzolash uchun",
+   "Hamyonni to‘ldirib turish uchun",
+   "Narxni aniq belgilash uchun",
+   "Tarmoqqa tezda ulanish uchun"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 267,
+  "savol": "Dunyodagi birinchi kriptovalyuta qanday nomlanadi?",
+  "variantlar": [
+   "Bitcoin valyutasi",
+   "Ethereum valyutasi",
+   "Litecoin valyutasi",
+   "Ripple valyutasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 268,
+  "savol": "Moliya sohasida CBDC qisqartmasi nimani bildiradi?",
+  "variantlar": [
+   "Markaziy bank raqamli valyutasi",
+   "Tijorat bankining elektron hamyoni",
+   "Raqamli hamyonning maxfiy kaliti",
+   "Xalqaro to‘lov kartasi tizimi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 269,
+  "savol": "Kriptoaktivlar orasida NFT qanday aktiv hisoblanadi?",
+  "variantlar": [
+   "Takrorlanmaydigan raqamli aktiv",
+   "Almashtiriladigan to‘lov vositasi",
+   "Shifrlanmagan ochiq ma’lumot",
+   "Markazlashgan bank omonati"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 270,
+  "savol": "Internetga ulanmagan kripto-hamyon qanday ataladi?",
+  "variantlar": [
+   "Sovuq hamyon",
+   "Issiq hamyon",
+   "Ochiq hamyon",
+   "Mobil hamyon"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 271,
+  "savol": "Ethereum tarmog‘ining o‘z valyutasi qanday nomlanadi?",
+  "variantlar": [
+   "Efir tangasi",
+   "Tether tangasi",
+   "Ripple tangasi",
+   "Bitkoin tangasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 272,
+  "savol": "Kripto-mayning jarayonida nima amalga oshiriladi?",
+  "variantlar": [
+   "Yangi bloklar yaratiladi",
+   "Eski hisoblar o‘chiriladi",
+   "Ochiq kalitlar sotiladi",
+   "Narxlar birjada belgilanadi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 273,
+  "savol": "Kripto-birjaning asosiy vazifasi nimadan iborat?",
+  "variantlar": [
+   "Kriptoaktivlar almashinuvi",
+   "Soliq hisob-kitoblari",
+   "Bank kreditlashtirishi",
+   "Davlat ro‘yxatlashtirishi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 274,
+  "savol": "Haqiqiy aktivni raqamli tokenga aylantirish qanday ataladi?",
+  "variantlar": [
+   "Tokenizatsiya jarayoni",
+   "Simmetrik shifrlash jarayoni",
+   "Uzoq arxivlash jarayoni",
+   "Tezkor indekslash jarayoni"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 275,
+  "savol": "Kripto-hamyonni tiklash uchun nima saqlanishi kerak?",
+  "variantlar": [
+   "Maxfiy seed-ibora",
+   "Ochiq blok manzili",
+   "Bank hisob raqami",
+   "Oddiy brauzer tarixi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 276,
+  "savol": "B2C modeli qanday savdoni ifodalaydi?",
+  "variantlar": [
+   "Biznesdan iste’molchiga",
+   "Biznesdan tadbirkorga",
+   "Davlatdan iste’molchiga",
+   "Tadbirkordan davlatga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 277,
+  "savol": "C2C modeli qanday savdoni ifodalaydi?",
+  "variantlar": [
+   "Iste’molchidan iste’molchiga",
+   "Iste’molchidan tadbirkorga",
+   "Tashkilotdan iste’molchiga",
+   "Tashkilotdan tadbirkorga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 278,
+  "savol": "B2G modelida savdo kim bilan amalga oshiriladi?",
+  "variantlar": [
+   "Davlat tashkilotlari bilan",
+   "Xususiy iste’molchilar bilan",
+   "Mahalliy tadbirkorlar bilan",
+   "Xorijiy sayyohlar bilan"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 279,
+  "savol": "Onlayn do‘konda tanlangan mahsulotlar qayerga joylanadi?",
+  "variantlar": [
+   "Elektron savatga",
+   "Elektron pochtaga",
+   "Elektron hamyonga",
+   "Elektron jadvalga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 280,
+  "savol": "Marketpleys qanday savdo maydoni hisoblanadi?",
+  "variantlar": [
+   "Ko‘p sotuvchili platforma",
+   "Bitta sotuvchili platforma",
+   "Yopiq korporativ platforma",
+   "Davlat monopol platformasi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 281,
+  "savol": "Click va Payme qanday tizimlarga misol bo‘ladi?",
+  "variantlar": [
+   "Elektron to‘lov tizimlari",
+   "Elektron pochta tizimlari",
+   "Elektron hujjat tizimlari",
+   "Elektron kutubxona tizimlari"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 282,
+  "savol": "Plastik kartadagi PIN-kod nima uchun kerak?",
+  "variantlar": [
+   "Egasini tasdiqlash uchun",
+   "Balansni oshirish uchun",
+   "Chekni chiqarish uchun",
+   "Kartani bezash uchun"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 283,
+  "savol": "Elektron hamyon asosan nima uchun ishlatiladi?",
+  "variantlar": [
+   "Onlayn to‘lovlarni bajarish",
+   "Tovar zaxirasini hisoblash",
+   "Reklama roliklarini tayyorlash",
+   "Sayt sahifalarini joylashtirish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 284,
+  "savol": "Mobil tijorat nimaga asoslangan savdo hisoblanadi?",
+  "variantlar": [
+   "Mobil qurilmalardagi savdo",
+   "Statsionar kompyuterdagi savdo",
+   "Qog‘oz kataloglardagi savdo",
+   "Televizor ekranidagi savdo"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 285,
+  "savol": "SEO ning asosiy maqsadi nimadan iborat?",
+  "variantlar": [
+   "Saytni qidiruvda yuqoriga chiqarish",
+   "Saytni viruslardan himoya qilish",
+   "Saytni serverga joylash jarayoni",
+   "Saytni butunlay yangi dizaynga o‘tkazish"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 286,
+  "savol": "Internet-marketingda kontekstli reklama qayerda joylanadi?",
+  "variantlar": [
+   "Qidiruv natijalari sahifasida",
+   "Qog‘oz gazeta sahifasida",
+   "Televizor dasturlari oralig‘ida",
+   "Radio eshittirishlari oralig‘ida"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 287,
+  "savol": "Elektron tijoratning sotuvchi uchun afzalligi nimada?",
+  "variantlar": [
+   "Xarajatlarning kamayishi",
+   "Ijara to‘lovining oshishi",
+   "Mijozlar sonining qisqarishi",
+   "Sotuv hajmining pasayishi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 288,
+  "savol": "Elektron tijoratda logistika xizmati nimani ta’minlaydi?",
+  "variantlar": [
+   "Tovarni yetkazib berishni",
+   "Saytni ishlab chiqishni",
+   "Reklama matnini yozishni",
+   "To‘lovni qabul qilishni"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 289,
+  "savol": "Ma’lumotni faqat ruxsat etilganlar ko‘rishi qanday tamoyil?",
+  "variantlar": [
+   "Konfidensiallik tamoyili",
+   "Foydalanuvchanlik tamoyili",
+   "Ishonchlilik tamoyili",
+   "Uzluksizlik tamoyili"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 290,
+  "savol": "Ma’lumotning o‘zgartirilmaganligi qaysi tamoyil bilan bog‘liq?",
+  "variantlar": [
+   "Yaxlitlik tamoyili",
+   "Ochiqlik tamoyili",
+   "Tezkorlik tamoyili",
+   "Qulaylik tamoyili"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 291,
+  "savol": "Simmetrik shifrlashda nechta kalit ishlatiladi?",
+  "variantlar": [
+   "Bitta maxfiy kalit",
+   "Ikkita ochiq kalit",
+   "Uchta turli kalit",
+   "To‘rtta qisqa kalit"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 292,
+  "savol": "Asimmetrik shifrlashda qanday kalitlar juftligi ishlatiladi?",
+  "variantlar": [
+   "Ochiq va maxfiy kalit",
+   "Uzun va qisqa kalit",
+   "Asosiy va zaxira kalit",
+   "Statik va dinamik kalit"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 293,
+  "savol": "Xesh funksiyasining natijasi qanday bo‘ladi?",
+  "variantlar": [
+   "Doimiy uzunlikdagi qiymat",
+   "O‘zgaruvchan uzunlikdagi qiymat",
+   "Qayta tiklanadigan qiymat",
+   "Shifrdan ochiladigan qiymat"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 294,
+  "savol": "Fishing hujumi asosan nimaga qaratilgan?",
+  "variantlar": [
+   "Maxfiy ma’lumotlarni o‘g‘irlashga",
+   "Tarmoq tezligini sezilarli oshirishga",
+   "Dastur xatolarini tezda tuzatishga",
+   "Fayl hajmini avtomatik kichraytirishga"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 295,
+  "savol": "Kompyuterni viruslardan himoya qiluvchi dastur qaysi?",
+  "variantlar": [
+   "Antivirus dasturi",
+   "Arxivator dasturi",
+   "Brauzer dasturi",
+   "Drayver dasturi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 296,
+  "savol": "O‘zini foydali dastur sifatida yashiradigan zararli dastur qaysi?",
+  "variantlar": [
+   "Troyan dasturi",
+   "Arxiv dasturi",
+   "Drayver dasturi",
+   "Brauzer dasturi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 297,
+  "savol": "Zaxira nusxalash asosan nimadan himoya qiladi?",
+  "variantlar": [
+   "Ma’lumot yo‘qolishidan",
+   "Tarmoq sekinlashuvidan",
+   "Parol murakkabligidan",
+   "Reklama ko‘payishidan"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 298,
+  "savol": "Ishonchli parol qanday bo‘lishi talab etiladi?",
+  "variantlar": [
+   "Uzun va murakkab",
+   "Oddiy va yodlanuvchan",
+   "Qisqa va takroriy",
+   "Sodda va ketma-ket"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 299,
+  "savol": "DDoS hujumi natijasida onlayn xizmat qanday holatga tushadi?",
+  "variantlar": [
+   "Ishdan chiqib qoladi",
+   "Tezroq ishlab turadi",
+   "Avtomatik zaxira oladi",
+   "Mustaqil yangilanib ketadi"
+  ],
+  "togri": 0
+ },
+ {
+  "id": 300,
+  "savol": "Axborot xavfsizligi qanday hujjatlar bilan tartibga solinadi?",
+  "variantlar": [
+   "Qonun va standartlar",
+   "Reklama va e’lonlar",
+   "Kitob va qo‘llanmalar",
+   "Maqola va taqdimotlar"
+  ],
+  "togri": 0
+ }
+]
