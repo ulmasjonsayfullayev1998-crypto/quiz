@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Informatika testlari</title>
+<meta name="claude:search" content="Informatika fanidan 300 ta test savoli bo'yicha sessiyaga tayyorgarlik sayti. Bloklar bo'yicha mashq, 50 savol va 70 daqiqalik sessiya simulyatsiyasi, xatolar ustida ishlash, savollar ro'yxati va statistika. To'q yashil sarlavha va 300 katakli o'zlashtirish xaritasi bilan quiz, test trenajyori.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday — study tool for a session exam
+   IDEA an exam answer sheet: every question is a bubble that fills as it is learned
+   PICTURE 300-cell mastery map, 12 rows of 25, each row is a block you tap to practise
+   COLOUR deep transit green ground up top, white below, lime-white for learned, coral for mistakes
+   TYPE Inter Tight 800 + Inter
+   LAYOUT laptop: title + figure + session button left, map right; phone: title, map, button, modes */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1714);--ink:light-dark(#0f1f1b,#e8f0ec);--mut:light-dark(#5b6d66,#94a9a1);--line:light-dark(#dbe5e0,#233a32);--soft:light-dark(#f1f6f3,#11231d);--band:light-dark(#00463c,#00332b);--lime:#e6f5c8;--coral:#ff6f59;--ok:light-dark(#0a7d55,#3fd39a);--okbg:light-dark(#e2f6ec,#0f3a2a);--bad:light-dark(#c8402b,#ff8a75);--badbg:light-dark(#fde7e3,#3d1d17);--sel:light-dark(#00463c,#7fd8b4);--qs:1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.band{background:var(--band);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(24px,4vw,48px));padding-bottom:clamp(24px,4vw,48px)}
+.hero{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}}
+.hero h1{font-size:clamp(32px,4.6vw,52px);font-weight:800}
+.hero .sub{color:#cfe3da;margin:10px 0 22px}
+.big{font:800 clamp(44px,6vw,72px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em;color:var(--lime)}
+.big small{font-size:.36em;color:#cfe3da;font-weight:600;letter-spacing:0}
+.meter{height:8px;background:rgba(255,255,255,.14);border-radius:4px;overflow:hidden;margin:12px 0 24px;max-width:420px}
+.meter i{display:block;height:100%;background:var(--lime)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{border:0;border-radius:10px;padding:12px 18px;min-height:46px;font-weight:600;background:var(--soft);color:var(--ink);border:1px solid var(--line);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{filter:brightness(.97)}
+.btn:focus-visible,.opt:focus-visible,.row:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.btn.pri{background:var(--band);color:#fff;border-color:transparent}
+.band .btn.pri{background:var(--lime);color:#00332b;font-size:17px;padding:14px 22px}
+.band .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.btn.sm{min-height:38px;padding:7px 12px;font-size:14px}
+.btn.danger{background:var(--badbg);color:var(--bad);border-color:transparent}
+.map{display:grid;gap:5px}
+.row{display:grid;grid-template-columns:3.6em minmax(0,1fr) 2.6em;gap:8px;align-items:center;background:none;border:0;padding:3px 4px;border-radius:6px;color:#cfe3da;font-size:12px;text-align:left}
+.row:hover{background:rgba(255,255,255,.08)}
+.row b{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.row em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;color:var(--lime)}
+.cells{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:2px}
+.cells i{aspect-ratio:1;border-radius:2px;background:rgba(255,255,255,.13)}
+.cells i.s1{background:#5f9c86}.cells i.s2{background:var(--coral)}.cells i.s3{background:var(--lime)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:#cfe3da;margin-top:12px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:11px;height:11px;border-radius:2px;display:inline-block}
+.resume{background:var(--coral);color:#2b0c05;border-radius:12px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:22px}
+.resume .btn{background:#fff;color:#2b0c05;border:0}
+details.opts{margin-top:14px;color:#cfe3da;font-size:14px}
+details.opts summary{cursor:pointer}
+.optsrow{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:10px}
+.optsrow label{display:grid;gap:4px;font-size:13px}
+.optsrow select,.optsrow input{background:#fff;color:#0f1f1b;border:0;border-radius:8px;padding:9px 10px;font-size:16px;min-width:7em}
+.sec{padding-block:clamp(24px,4vw,48px)}
+.cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--bg);text-align:left;display:grid;gap:6px;align-content:start;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--sel)}
+.card h3{font-size:20px}
+.card p{margin:0;color:var(--mut);font-size:14px}
+.card .n{font:800 28px/1 "Inter Tight",sans-serif;color:var(--sel)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:14px}
+/* quiz views */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--band);color:#fff;padding-block:10px}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--band);z-index:6}
+.topin{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.topin .t{font-weight:600;flex:1 1 auto}
+.topin .btn{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.25)}
+.timer{font:700 20px/1 "Inter Tight",sans-serif;font-variant-numeric:tabular-nums;background:rgba(255,255,255,.12);padding:8px 12px;border-radius:8px;white-space:nowrap}
+.timer.low{background:var(--coral);color:#2b0c05}
+.bar{height:5px;background:rgba(255,255,255,.15);border-radius:3px;margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--lime)}
+.qwrap{max-width:820px;margin:0 auto;padding-block:clamp(20px,3vw,36px)}
+.qmeta{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--mut);font-size:14px;margin-bottom:10px}
+.star{background:none;border:1px solid var(--line);border-radius:8px;min-height:38px;padding:4px 10px;color:var(--mut);font-size:14px}
+.star.on{color:#b7791f;border-color:#e8c37a;background:light-dark(#fff7e6,#2e2410)}
+.q{font:600 calc(21px*var(--qs))/1.35 "Inter Tight",Inter,sans-serif;letter-spacing:-.01em;margin:0 0 20px}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:12px;align-items:center;text-align:left;border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:12px 14px;min-height:56px;font-size:calc(17px*var(--qs))}
+.opt:hover:not([disabled]){border-color:var(--sel)}
+.opt .k{width:2.2em;height:2.2em;border-radius:50%;display:grid;place-items:center;font-weight:700;border:1.5px solid var(--line);font-size:15px}
+.opt.pick{border-color:var(--sel);background:var(--soft)}
+.opt.pick .k{background:var(--sel);color:var(--bg);border-color:var(--sel)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.ok .k{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.no{border-color:var(--bad);background:var(--badbg)}
+.opt.no .k{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default;color:inherit}
+.fb{margin-top:16px;font-weight:600;min-height:1.6em}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--bad)}
+.nav{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;margin-top:20px}
+.sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px;margin-top:26px}
+.sheet button{min-height:40px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);font-size:14px;font-variant-numeric:tabular-nums}
+.sheet button.a{background:var(--soft);border-color:var(--sel);color:var(--sel);font-weight:700}
+.sheet button.f{box-shadow:inset 0 -4px 0 var(--coral)}
+.sheet button.cur{outline:2px solid var(--coral);outline-offset:1px}
+.confirm{margin-top:16px;border:1.5px solid var(--coral);border-radius:12px;padding:14px;display:grid;gap:10px}
+.score{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));margin:8px 0 24px}
+.score div{border-top:3px solid var(--line);padding-top:8px}
+.score b{display:block;font:800 clamp(30px,4vw,44px)/1.05 "Inter Tight",sans-serif;font-variant-numeric:tabular-nums}
+.score span{color:var(--mut);font-size:14px}
+.grade{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 18px}
+.grade .g{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;font:800 52px/1 "Inter Tight",sans-serif;color:#fff;background:var(--band)}
+.grade .g.g2{background:var(--bad)}
+.rv{border-top:1px solid var(--line);padding-block:14px}
+.rv p{margin:0 0 6px;font-weight:600}
+.rv .a{font-size:15px;padding:2px 0}
+.rv .a.ok{color:var(--ok)}.rv .a.no{color:var(--bad);text-decoration:line-through}
+.rv .nm{color:var(--mut);font-weight:500;margin-right:6px}
+.search{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.search input{border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:11px 12px;font-size:16px;flex:1 1 220px}
+.search input.num{flex:0 1 130px}
+.li{display:grid;grid-template-columns:3em minmax(0,1fr) auto;gap:10px;border-top:1px solid var(--line);padding-block:12px;align-items:start}
+.li .nm{color:var(--mut);font-variant-numeric:tabular-nums;padding-top:1px}
+.li p{margin:0 0 4px;font-weight:600}
+.li .ans{color:var(--ok)}
+.li.hl{background:var(--soft)}
+.hbars{display:grid;gap:8px}
+.hb{display:grid;grid-template-columns:5.2em minmax(0,1fr) 3.4em;gap:10px;align-items:center;font-size:14px}
+.hb .tr{height:14px;background:var(--soft);border-radius:4px;overflow:hidden;border:1px solid var(--line)}
+.hb .tr i{display:block;height:100%;background:var(--ok)}
+.hb b{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.two{display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.fig{position:relative;height:220px;border:1px solid var(--line);border-radius:12px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;font-size:13px;fill:var(--mut)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--mut);font-weight:600}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+textarea{width:100%;min-height:110px;border:1.5px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);font:13px/1.4 ui-monospace,monospace}
+.note{color:var(--mut);font-size:14px}
+.empty{padding:28px;border:1.5px dashed var(--line);border-radius:14px;color:var(--mut);text-align:center}
+.foot{border-top:1px solid var(--line);padding-block:22px;color:var(--mut);font-size:14px}
+@media(max-width:600px){.q{font-size:calc(19px*var(--qs))}.opt{font-size:calc(16px*var(--qs));padding:10px 12px}.row{grid-template-columns:3.2em minmax(0,1fr) 2.2em;gap:6px;font-size:11px}.cells{gap:1.5px}table{font-size:13px}th,td{padding:6px 4px}}
+@media(prefers-reduced-motion:no-preference){.opt,.btn,.meter i,.bar i{transition:background .15s,border-color .15s,width .3s}}
+</style>
+
+
+</head>
+<body>
+<div id="app"></div>
+
+<script>
+{
+const RAW=[["AKT qisqartmasi o‘zbek tilida nimani anglatadi?","Axborot-kommunikatsiya texnologiyalari","Avtomatlashtirilgan kompyuter tizimlari","Aniqlangan korporativ texnologiyalar","Axborotli kompyuter texnikasi"],["Iqtisodiyotda AKT ning asosiy vazifasi nimadan iborat?","Axborot oqimlarini boshqarish","Mahsulot narxini oshirish","Ishchilar sonini ko‘paytirish","Soliq stavkasini belgilash"],["AKT iqtisodiy jarayonlarga qanday ta’sir ko‘rsatadi?","Xarajatlarni kamaytiradi","Soliq stavkalarini belgilaydi","Jahon narxlarini oshiradi","Erkin raqobatni cheklaydi"],["Ma’lumot qayta ishlanib ma’no kasb etsa, nimaga aylanadi?","Foydali axborotga","Oddiy signalga","Texnik hujjatga","Statistik jadvalga"],["Ma’lumot tushunchasi o‘z mohiyatiga ko‘ra nimani ifodalaydi?","Qayta ishlanmagan belgilarni","Umumlashgan ilmiy qarashni","Tajribaga asoslangan xulosani","Tasdiqlangan rasmiy hisobni"],["Bilim axborotdan nimasi bilan farq qiladi?","Tajribaga asoslangan umumlashma","Tasodifiy raqamlarning to‘plami","O‘lchangan fizik kattalik qiymati","Qayta ishlanmagan belgilar ketma-ketligi"],["Axborotning ishonchlilik xususiyati nimani bildiradi?","Haqiqatga mos kelishi","Juda tez uzatilishi","Hajmining kattaligi","Narxining arzonligi"],["Axborotning dolzarblik xususiyati nimaga bog‘liq?","Vaqtida yetib kelishiga","Uzatish narxi pastligiga","Hajmining kichikligiga","Shaklining chiroyliligiga"],["To‘liqlik xususiyati axborot haqida nimani ko‘rsatadi?","Qaror uchun yetarliligini","Uzatish tezligi yuqoriligini","Saqlash narxi pastligini","Shakli qulay bo‘lganini"],["Axborotning qiymatliligi xususiyati qanday aniqlanadi?","Foydalanuvchiga keltirgan naf bilan","Belgilar sonining ko‘pligi bilan","Saqlash muddatining uzunligi bilan","Uzatish kanali kengligi bilan"],["Axborot resurslari deb nimaga aytiladi?","Hujjatlashtirilgan axborot majmui","Kompyuter uskunalarining to‘plami","Aloqa kanallarining umumiy tarmog‘i","Dasturchilar mehnat jamoasi majmui"],["Axborot resurslarining muhim xususiyati nima?","Foydalanganda kamaymasligi","Bir marta ishlatilishi","Og‘irlikka ega bo‘lishi","Faqat qog‘ozda saqlanishi"],["Axborot jamiyatining asosiy belgisi nimada?","Axborot ulushining ustunligida","Qishloq xo‘jaligi ustunligida","Og‘ir sanoat ustunligida","Savdo tarmog‘i ustunligida"],["Axborot jamiyatiga o‘tishda yetakchi omil nima?","Bilim va texnologiyalar","Arzon xom ashyo zaxirasi","Katta yer maydonlari","Ko‘p sonli ishchilar"],["Raqamli iqtisodiyot birinchi navbatda nimaga asoslanadi?","Raqamli ma’lumotlar oqimiga","Qo‘l mehnati asosiy ulushiga","Tabiiy resurs zaxiralariga","Naqd pul aylanmasi hajmiga"],["Raqamli iqtisodiyotning belgilaridan biri qaysi?","Elektron to‘lovlarning ustunligi","Qog‘oz hujjatlarning ko‘payishi","Naqd savdoning kengayishi","Qo‘l mehnatining oshishi"],["Raqamli iqtisodiyotda asosiy resurs nima hisoblanadi?","Ma’lumotlar va axborot","Yer va suv zaxirasi","Jismoniy qo‘l mehnati","Tabiiy xom ashyo zaxirasi"],["Raqamli iqtisodiyotga o‘tishning birinchi bosqichi qaysi?","Infratuzilmani shakllantirish bosqichi","Platformalarni birlashtirish bosqichi","Raqamli transformatsiya bosqichi","Global integratsiyalash bosqichi"],["“Raqamli O‘zbekiston – 2030” qanday hujjat hisoblanadi?","Milliy rivojlanish strategiyasi","Xalqaro savdo kelishuv shartnomasi","Davlat statistik yillik hisoboti","Ilmiy tadqiqot konsepsiyasi"],["“Raqamli O‘zbekiston – 2030” strategiyasining maqsadi nima?","Barcha tarmoqlarni raqamlashtirish","Soliq stavkalarini keskin oshirish","Import hajmini sezilarli ko‘paytirish","Naqd pul aylanmasini oshirish"],["Elektron hukumat tizimi birinchi navbatda kimga xizmat qiladi?","Aholi va tadbirkorlarga","Faqat xorijiy banklarga","Faqat ilmiy markazlarga","Faqat sanoat korxonalariga"],["Elektron tijorat tizimlari asosan nimani ta’minlaydi?","Onlayn savdo jarayonini","Qog‘oz hujjat aylanishini","Qo‘lda hisob yuritishni","Ishlab chiqarish nazoratini"],["Axborot texnologiyalari infratuzilmasiga nimalar kiradi?","Texnik va dasturiy ta’minot","Faqat tashqi savdo tizimi","Yalpi ichki mahsulot hajmi","Bank foiz stavkalari tizimi"],["Hardware atamasi o‘zbek tilida nimani bildiradi?","Texnik ta’minot","Dasturiy ta’minot","Axborot ta’minoti","Huquqiy ta’minot"],["Software atamasining o‘zbekcha muqobili qaysi?","Dasturiy ta’minot","Texnik ta’minot","Tashkiliy ta’minot","Huquqiy ta’minot"],["Qonun va me’yoriy hujjatlar qaysi ta’minotga kiradi?","Huquqiy ta’minotga","Texnik ta’minotga","Dasturiy ta’minotga","Axborot ta’minotiga"],["Xodimlar vazifalarini belgilash qaysi ta’minotga tegishli?","Tashkiliy ta’minotga","Texnik ta’minotga","Huquqiy ta’minotga","Dasturiy ta’minotga"],["Kompyuter tizimining markaziy qurilmasi qaysi hisoblanadi?","Mikroprotsessor qurilmasi","Lazerli printer qurilmasi","Optik skaner qurilmasi","Tashqi xotira qurilmasi"],["Printer va skaner qanday qurilmalar hisoblanadi?","Periferiya qurilmalari","Markaziy protsessorlar","Tizimli dasturlar","Operatsion tizimlar"],["Tashqi xotira qurilmasiga qaysi biri misol bo‘ladi?","Qattiq disk qurilmasi","Markaziy protsessor yadrosi","Operativ xotira moduli","Video karta kontrolleri"],["Operativ xotiraning asosiy xususiyati nima?","Energiyaga bog‘liq ishlashi","Ma’lumotni doimiy saqlashi","Juda sekin ishlab berishi","Faqat matnlarni saqlashi"],["Smartfon va planshet qanday qurilmalar sirasiga kiradi?","Mobil qurilmalar sirasiga","Server tizimlari sirasiga","Tarmoq kommutatorlari sirasiga","Bosma qurilmalar sirasiga"],["Mobil qurilmalarning iqtisodiyotdagi asosiy afzalligi nima?","Harakatdagi xizmat imkoniyati","Juda katta ekran o‘lchami","Yuqori quvvatli protsessor","Arzon ishlab chiqarish narxi"],["Dasturiy ta’minot necha asosiy turga bo‘linadi?","Uch turga","To‘rt turga","Besh turga","Ikki turga"],["Operatsion tizim dasturiy ta’minotning qaysi turiga kiradi?","Tizimli dasturiy ta’minotga","Amaliy dasturiy ta’minotga","Instrumental dasturiy ta’minotga","Tashkiliy dasturiy ta’minotga"],["Microsoft Excel qanday dasturiy ta’minot hisoblanadi?","Amaliy dasturiy ta’minot","Tizimli dasturiy ta’minot","Instrumental dasturiy ta’minot","Xizmatchi dasturiy ta’minot"],["Dasturlash tillari va kompilyatorlar qaysi turga kiradi?","Instrumental dasturiy ta’minotga","Amaliy maxsus dasturiy ta’minotga","Tizimli bazaviy dasturiy ta’minotga","Matnli tahrir dasturiy ta’minotga"],["Instrumental dasturiy ta’minot nima uchun xizmat qiladi?","Yangi dasturlar yaratishga","Matn hujjatlarini tahrirlashga","Jadval hisoblarini bajarishga","Rasmlarni qayta ishlashga"],["Operatsion tizimning asosiy vazifasi nimadan iborat?","Qurilmalar ishini boshqarish","Soliq hisobini mustaqil yuritish","Biznes rejalarini batafsil tuzish","Reklama matnini mustaqil yaratish"],["Linux qanday dasturiy mahsulot hisoblanadi?","Operatsion tizim turi","Jadval muharriri turi","Grafik muharrir turi","Antivirus dasturi turi"],["Pullik va to‘liq huquqli dasturlar qanday nomlanadi?","Tijorat dasturlari","Bepul dasturlar","Sinov dasturlari","Erkin dasturlar"],["Freeware turkumidagi dasturlar qanday tarqatiladi?","Mutlaqo bepul tarzda","Yillik to‘lov asosida","Faqat sinov muddatiga","Litsenziya sotib olinib"],["Shareware dasturlarining asosiy xususiyati nima?","Sinov muddati belgilanishi","Manba kodi ochiqligi","Mutlaqo bepul tarqalishi","Yillik to‘lov olinmasligi"],["Ochiq kodli dasturlarning asosiy belgisi nimada?","Manba kodining ochiqligida","Litsenziya narxi qimmatligida","Sinov muddati qisqaligida","Foydalanuvchilar soni chekligida"],["GPL qisqartmasi qanday litsenziyani bildiradi?","Umumiy ommaviy litsenziyani","Shaxsiy tijorat litsenziyasini","Vaqtinchalik sinov litsenziyasini","Korporativ yillik litsenziyani"],["GPL litsenziyasi foydalanuvchiga nimani kafolatlaydi?","Dasturni erkin tarqatishni","Dastur narxini oshirishni","Manba kodini yopishni","Sotuvni cheklab qo‘yishni"],["Microsoft Office ning ochiq kodli muqobili qaysi?","LibreOffice dastur paketi","Adobe grafik dastur paketi","Windows tizimli dastur paketi","Oracle server dastur paketi"],["Adobe Photoshop ning ochiq kodli muqobili qaysi?","GIMP grafik muharriri","Excel jadval muharriri","Word matn muharriri","Access baza muharriri"],["Windows tizimining ochiq kodli muqobili qaysi?","Linux operatsion tizimi","macOS operatsion tizimi","Android ilovalar tizimi","Oracle ma’lumotlar tizimi"],["Dasturdan foydalanish huquqini beruvchi hujjat qanday nomlanadi?","Litsenziya shartnomasi","Kafolat xati nusxasi","Texnik pasport varaqasi","Buyurtma blankasi nusxasi"],["MS Word qanday dastur turiga kiradi?","Matn muharriri","Jadval muharriri","Grafik muharriri","Tarmoq brauzeri"],["Matn ko‘rinishini saqlaydigan tayyor to‘plam nima deb ataladi?","Uslublar to‘plami","Kolontitul maydoni","Mundarija ro‘yxati","Xatboshi oralig‘i"],["Avtomatik mundarija tuzish uchun matnga nima qo‘llanadi?","Sarlavha uslublari","Jadval chegaralari","Kolontitul raqami","Ro‘yxat belgilari"],["“Table of Contents” atamasining o‘zbekcha muqobili qaysi?","Hujjat mundarijasi","Sahifa kolontituli","Hujjat uslublari","Matn xatboshisi"],["Sahifaning yuqori va pastki qismidagi takrorlanuvchi yozuv nima?","Kolontitul matni","Mundarija bandi","Xatboshi belgisi","Izoh maydoni"],["MS Word hujjatining asosiy fayl formati qaysi?","DOCX formati","XLSX formati","PPTX formati","MDB formati"],["O‘zgartirilmaydigan ko‘rinishda tarqatish uchun qaysi format qulay?","PDF formati","TXT formati","CSV formati","RTF formati"],["Bir xil xatni ko‘p manzilga tayyorlash amali qanday ataladi?","Pochta birlashtirish","Hujjatni himoyalash","Hujjatni nusxalash","Hujjatni formatlash"],["Birlashtirishda manzillar ro‘yxati qaysi faylda saqlanadi?","Ma’lumotlar manbasida","Uslublar maxsus jadvalida","Kolontitul yuqori qismida","Mundarija ichki bandida"],["Hujjatni parol bilan yopish amali qanday nomlanadi?","Hujjatni himoyalash","Hujjatni nusxalash","Hujjatni saralash","Hujjatni ko‘chirish"],["Word hujjatida sonlarni taqqoslab ko‘rsatish uchun nima qo‘yiladi?","Ustunli diagramma","Sahifa kolontituli","Hujjat mundarijasi","Matn xatboshisi"],["Word da sahifa raqamlari qaysi menyu orqali qo‘yiladi?","Insert menyusi","Review menyusi","Design menyusi","Layout menyusi"],["Word hujjatida rasm o‘lchamini o‘zgartirish uchun nima ishlatiladi?","Burchak markerlari","Kolontitul chizig‘i","Jadval chegaralari","Sahifa raqamlari"],["Jadvalning ikki katagini bitta katakka aylantirish amali nima?","Kataklarni birlashtirish","Kataklarni teng ajratish","Kataklarni qayta formatlash","Kataklarni tezda nusxalash"],["Iqtisodiy hujjatning rasmiy rekvizitlariga nima kiradi?","Tashkilot nomi","Diagramma turi","Uslublar paneli","Sahifa chegarasi"],["Matnni faqat o‘ng chetga tekislash qanday nomlanadi?","O‘ngga tekislash","Chapga tekislash","Markazga tekislash","Kenglikka tekislash"],["Hujjatda yangi sahifani majburiy boshlash uchun nima qo‘yiladi?","Sahifa uzilishi","Ustun chegarasi","Jadval sarlavhasi","Matn xatboshisi"],["Sarlavhalar o‘zgarganda mundarija bilan nima qilish kerak?","Mundarijani yangilash","Mundarijani o‘chirish","Mundarijani nusxalash","Mundarijani himoyalash"],["Iqtisodiy hisobotni chop etishdan oldin qaysi rejim ishlatiladi?","Oldindan ko‘rish","Tahrirlash rejimi","Himoyalash rejimi","Birlashtirish rejimi"],["Word hujjatiga izoh qoldirish uchun qaysi vosita ishlatiladi?","Sharhlar vositasi","Uslublar vositasi","Mundarija vositasi","Diagramma vositasi"],["Quyidagi formatlardan qaysi biri Word hujjatining eski formati?","DOC formati","XLS formati","PPT formati","DBF formati"],["Hujjatni faqat o‘qish uchun ochish nimani ta’minlaydi?","Tahrirni cheklashni","Matnni formatlashni","Sahifani raqamlashni","Jadvalni nusxalashni"],["Rasm ostiga yozilgan tushuntirish yozuvi qanday nomlanadi?","Rasm nomlanishi","Rasm chegarasi","Rasm o‘lchami","Rasm ramkasi"],["Word shablon faylining kengaytmasi qaysi?","DOTX kengaytmasi","XLTX kengaytmasi","POTX kengaytmasi","PPSX kengaytmasi"],["Excel varag‘ida qator va ustun kesishgan joy nima?","Jadval katagi","Jadval ustuni","Ishchi varaqcha","Kataklar bloki"],["Qo‘shni kataklardan tuzilgan guruh qanday nomlanadi?","Kataklar diapazoni","Kataklar uslubi","Varaqlar ro‘yxati","Formulalar qatori"],["Excel ishchi kitobi qaysi qismlardan tashkil topadi?","Ishchi varaqlardan","Ishchi uslublardan","Ishchi izohlardan","Ishchi ramkalardan"],["A1 ko‘rinishidagi murojaat qanday murojaat hisoblanadi?","Nisbiy murojaat","Absolyut murojaat","Aralash murojaat","Tashqi murojaat"],["$A$1 ko‘rinishidagi murojaat qanday ataladi?","Absolyut murojaat","Nisbiy murojaat","Aralash murojaat","Nomli murojaat"],["Absolyut murojaatda qaysi belgi qo‘yiladi?","Dollar belgisi","Foiz belgisi","Yulduz belgisi","Qavs belgisi"],["Excel katagida formula qaysi belgidan boshlanadi?","Tenglik belgisidan","Qavs belgisidan","Nuqta belgisidan","Foiz belgisidan"],["SUM funksiyasi qanday natija beradi?","Sonlar yig‘indisini","Sonlar o‘rtachasini","Kataklar sonini","Matnlar uzunligini"],["AVERAGE funksiyasi qaysi ko‘rsatkichni hisoblaydi?","Sonlar o‘rtachasini","Sonlar yig‘indisini","Qiymatlar sonini","Sonlar ko‘paytmasini"],["MIN funksiyasi qaysi qiymatni qaytaradi?","Eng kichik qiymatni","Eng katta qiymatni","Eng oxirgi qiymatni","Eng birinchi qiymatni"],["MAX funksiyasi qaysi qiymatni qaytaradi?","Eng katta qiymatni","Eng kichik qiymatni","Eng birinchi qiymatni","Eng oxirgi qiymatni"],["COUNT funksiyasi diapazonda nimani sanaydi?","Sonli kataklar sonini","Bo‘sh kataklar sonini","Matnli kataklar nomini","Barcha varaqlar sonini"],["IF funksiyasi qanday vazifani bajaradi?","Shartni tekshiradi","Sonlarni qo‘shadi","Kataklarni sanaydi","Matnni birlashtiradi"],["VLOOKUP funksiyasi jadvalda qiymatni qanday izlaydi?","Vertikal yo‘nalishda","Gorizontal yo‘nalishda","Diagonal yo‘nalishda","Tasodifiy yo‘nalishda"],["PMT funksiyasi kredit bo‘yicha nimani hisoblaydi?","Davriy to‘lov miqdorini","Kelgusi qiymat miqdorini","Hozirgi qiymat miqdorini","Foyda normasi miqdorini"],["FV funksiyasi qaysi qiymatni topadi?","Kelgusi qiymatni","Hozirgi qiymatni","Davriy to‘lovni","Foyda normasini"],["PV funksiyasi investitsiyada nimani aniqlaydi?","Hozirgi qiymatni","Kelgusi qiymatni","Davriy to‘lovni","Foiz stavkasini"],["NPV funksiyasi qaysi ko‘rsatkichni hisoblaydi?","Sof joriy qiymatni","Ichki foyda normasini","Davriy to‘lov summasini","Yillik soliq summasini"],["IRR funksiyasi qaysi ko‘rsatkichni topadi?","Ichki foyda normasini","Sof joriy qiymatni","Davriy to‘lov summasini","Yillik soliq summasini"],["Ma’lumotlarni o‘sish tartibida joylash amali nima?","Ma’lumotlarni saralash","Ma’lumotlarni filtrlash","Ma’lumotlarni himoyalash","Ma’lumotlarni nusxalash"],["Faqat kerakli yozuvlarni ko‘rsatish amali qanday ataladi?","Ma’lumotlarni filtrlash","Ma’lumotlarni saralash","Ma’lumotlarni raqamlash","Ma’lumotlarni nusxalash"],["Shartga mos kataklarni avtomatik bo‘yash qanday nomlanadi?","Shartli formatlash","Avtomatik saralash","Oddiy filtrlash","Shartli raqamlash"],["Katta jadvalni tez jamlash uchun qaysi vosita ishlatiladi?","Jamlama jadval","Shartli formatlash","Avtomatik saralash","Oddiy filtrlash"],["Bir nechta tovar hajmini taqqoslash uchun qaysi diagramma mos?","Ustunli diagramma","Doiraviy diagramma","Chiziqli diagramma","Nuqtali diagramma"],["Ulushlarni foizda ko‘rsatish uchun qaysi diagramma qulay?","Doiraviy diagramma","Ustunli diagramma","Chiziqli diagramma","Nuqtali diagramma"],["Vaqt bo‘yicha o‘zgarishni ko‘rsatishda qaysi diagramma mos?","Chiziqli diagramma","Doiraviy diagramma","Ustunli diagramma","Halqa diagrammasi"],["Microsoft paketidagi taqdimot tayyorlash dasturi qaysi?","Microsoft PowerPoint","Microsoft Publisher","Microsoft OneNote","Microsoft Outlook"],["Google xizmatlaridagi taqdimot muharriri qanday nomlanadi?","Google Slides","Google Sheets","Google Forms","Google Keep"],["Cheksiz kanvas va zoom asosida ishlovchi xizmat qaysi?","Prezi platformasi","Canva platformasi","Slides platformasi","Keynote platformasi"],["Canva xizmatining asosiy imkoniyati nimadan iborat?","Tayyor dizayn shablonlari","Tarmoq paketlari tahlili","Elektron jadval formulasi","Mantiqiy so‘rovlar tuzilmasi"],["Prezi taqdimoti qanday tamoyilga asoslangan?","Cheksiz kanvas va zoom","Ketma-ket slayd varaqlari","Jadval katakchalari tahriri","Matnli hujjat sahifalari"],["PowerPoint taqdimotining standart fayl kengaytmasi qaysi?",".pptx formati",".docx formati",".xlsx formati",".accdb formati"],["Onlayn taqdimot xizmatlarining asosiy afzalligi nimada?","Birgalikda onlayn tahrirlash","Ovozli telefon aloqasini o‘rnatish","Mahalliy diskda majburiy saqlash","Qog‘ozli nusxa chiqarish imkoni"],["Keynote taqdimot dasturi qaysi tizim uchun yaratilgan?","Apple macOS tizimi","Google Android tizimi","Linux Ubuntu tizimi","Symbian mobil tizimi"],["10-20-30 qoidasiga ko‘ra slaydlar soni qancha bo‘ladi?","10 slayd","20 slayd","30 slayd","40 slayd"],["10-20-30 qoidasiga ko‘ra taqdimot davomiyligi qancha?","20 daqiqa","10 daqiqa","30 daqiqa","40 daqiqa"],["10-20-30 qoidasiga ko‘ra shrift o‘lchami qanday bo‘ladi?","30 punkt shrift","10 punkt shrift","20 punkt shrift","14 punkt shrift"],["Slaydga matn joylashtirishda qanday shakl tavsiya etiladi?","Qisqa tezis shaklida","To‘liq matn ko‘rinishida","Uzun iqtiboslar bilan","Batafsil izoh tarzida"],["Slayd maketi (layout) nimani belgilaydi?","Slayddagi obyektlar joylashuvi","Taqdimotdagi slaydlar soni","Animatsiya davomiyligi vaqti","Fayl saqlash formati turi"],["Slaydlar almashinuvida qo‘llanadigan effekt qanday ataladi?","O‘tish effekti","Animatsiya effekti","Gipermatn havolasi","Maket shabloni"],["Slaydga qo‘shiladigan ovoz va video nima deb ataladi?","Multimedia elementlari","Gipermatn havolalari","Dizayn shablonlari","O‘tish effektlari"],["Taqdimotni faqat namoyish rejimida ochuvchi format qaysi?",".ppsx formati",".pptx formati",".potx formati",".pdf formati"],["Slaydda rang tanlashda qanday tavsiya beriladi?","Cheklangan rang gammasi","Har xil yorqin ranglar","Ko‘p rangli naqshlar","Fonda rangli suratlar"],["Taqdimotni himoya qilishda nimaga alohida e’tibor beriladi?","Belgilangan vaqtga rioya","Slaydlarni to‘liq o‘qish","Matnni yoddan aytish","Jadvallarni ko‘paytirish"],["LAN qisqartmasi qanday tarmoqni bildiradi?","Lokal hududiy tarmoq","Shahar hududiy tarmoq","Global hududiy tarmoq","Simsiz shaxsiy tarmoq"],["WAN qisqartmasi qanday tarmoqni bildiradi?","Keng hududli tarmoq","Lokal hududli tarmoq","Shahar hududli tarmoq","Shaxsiy hududli tarmoq"],["MAN tarmog‘i qaysi hududni qamrab oladi?","Bitta shahar hududini","Bitta bino xonasini","Butun dunyo hududini","Bitta ish stolini"],["Qurilmalar markaziy qurilmaga ulanadigan topologiya qanday ataladi?","Yulduz topologiyasi","Halqa topologiyasi","Shina topologiyasi","Daraxt topologiyasi"],["Qurilmalar bitta umumiy kabelga ulanadigan topologiya qaysi?","Shina topologiyasi","Halqa topologiyasi","Yulduz topologiyasi","Panjara topologiyasi"],["Internetga ulanish xizmatini ko‘rsatuvchi tashkilot qanday ataladi?","Internet provayderi","Domen registratori","Tarmoq administratori","Server dasturchisi"],["Tarmoqdagi qurilmaning mantiqiy raqamli manzili qanday ataladi?","Tarmoq IP-manzili","Tarmoq domen nomi","Tarmoq URL havolasi","Tarmoq MAC raqami"],["DNS tizimining asosiy vazifasi nimadan iborat?","Domen nomini IP-manzilga moslash","Elektron xatni serverga jo‘natish","Veb-sahifani brauzerda tahrirlash","Faylni serverga arxivlab yuklash"],["URL manzilidagi “https” qismi nimani bildiradi?","Uzatish protokoli turini","Server domen nomini","Sahifa fayl nomini","Qidiruv so‘rovi matnini"],["HTTPS protokoli HTTP dan nimasi bilan farq qiladi?","Ma’lumotni shifrlashi bilan","Ma’lumotni arxivlashi bilan","Ma’lumotni saralashi bilan","Ma’lumotni nusxalashi bilan"],["Veb-sahifalarni ko‘rish uchun qanday dastur kerak?","Veb-brauzer dasturi","Matn muharriri dasturi","Arxivlovchi dasturi","Antivirus dasturi"],["Quyidagilardan qaysi biri veb-brauzer hisoblanadi?","Google Chrome brauzeri","Microsoft Access dasturi","Adobe Reader dasturi","Total Commander dasturi"],["Internetda ma’lumot uzatish qaysi protokollarga asoslanadi?","TCP/IP protokollar to‘plami","SQL so‘rov buyruqlar to‘plami","HTML sahifa teglari to‘plami","CSS bezak uslublar to‘plami"],["Simsiz lokal tarmoq texnologiyasi qanday ataladi?","Wi-Fi texnologiyasi","Ethernet texnologiyasi","Bluetooth texnologiyasi","Infraqizil texnologiya"],["Veb-sahifalarni yaratishda qaysi belgilash tili ishlatiladi?","HTML belgilash tili","SQL so‘rovlar tili","Pascal dasturlash tili","Prolog mantiq tili"],["Bitta domen ostidagi bog‘langan sahifalar majmui nima?","Yaxlit veb-sayt","Yakka veb-sahifa","Elektron pochta","Qidiruv tizimi"],["HTML hujjatning asosiy tarkibiy qismi nima deb ataladi?","HTML teglari","SQL jadvallari","CSS fayllari","PHP sinflari"],["Web 2.0 tushunchasi avvalo nimani ifodalaydi?","Foydalanuvchi yaratgan kontent","Statik veb-sahifalar majmui","Mahalliy tarmoq xizmatlari majmui","Matnli brauzerlar dastlabki davri"],["Web 2.0 xizmatlariga nimalar misol bo‘ladi?","Ijtimoiy tarmoq saytlari","Matnli konsol buyruqlari","Statik katalog sahifalari","Mahalliy disk papkalari"],["Veb-saytning birinchi, asosiy sahifasi qanday ataladi?","Saytning bosh sahifasi","Saytning ichki havolasi","Saytning yon paneli","Saytning quyi menyusi"],["Veb-saytni Internetda joylashtirish xizmati qanday ataladi?","Xosting xizmati","Domen xizmati","Pochta xizmati","Qidiruv xizmati"],["Quyidagilardan qaysi biri qidiruv tizimi hisoblanadi?","Google qidiruv tizimi","Outlook pochta mijozi","Windows operatsion tizimi","Photoshop grafik dasturi"],["Qidiruvda aniq iborani izlash uchun qanday belgi qo‘yiladi?","Qo‘shtirnoq belgisi","Yulduzcha belgisi","Qavslar belgisi","Chiziqcha belgisi"],["Qidiruvni bitta sayt bilan chegaralovchi operator qaysi?","site: operatori","link: operatori","file: operatori","page: operatori"],["Qidiruv so‘rovidan biror so‘zni chiqarib tashlash uchun nima qo‘yiladi?","So‘z oldiga minus","So‘z oldiga plyus","So‘z oldiga nuqta","So‘z oldiga vergul"],["Samarali qidiruvning asosiy sharti nimadan iborat?","Aniq kalit so‘zlar","Uzun savol gaplari","Ko‘p sahifa ochish","Tasodifiy so‘z tanlash"],["Elektron xatni jo‘natish uchun qaysi protokol ishlatiladi?","SMTP protokoli","POP3 protokoli","IMAP protokoli","HTTP protokoli"],["Xatlarni serverda saqlab ishlash imkonini beruvchi protokol qaysi?","IMAP protokoli","SMTP protokoli","POP3 protokoli","SNMP protokoli"],["POP3 protokoli xatlar bilan qanday ishlaydi?","Xatlarni kompyuterga yuklaydi","Xatlarni serverda saqlaydi","Xatlarni tarmoqqa tarqatadi","Xatlarni darhol shifrlaydi"],["Elektron pochta manzilida qaysi belgi majburiy hisoblanadi?","Kuchukcha belgisi","Yulduzcha belgisi","Chiziqcha belgisi","Qavslar belgisi"],["E-pochta etikasiga ko‘ra xatda nima bo‘lishi lozim?","Aniq mavzu satri","Faqat bosh harflar","Uzun matnli iqtibos","Ko‘plab ilova fayllar"],["Elektron pochta xizmatlaridan biri qaysi?","Gmail pochta xizmati","Chrome brauzer dasturi","Excel jadval muharriri","Zoom video xizmati"],["Ma’lumotlar bazasi deb nimaga aytiladi?","Tartiblangan ma’lumotlar to‘plami","Dasturlar tizimli umumiy to‘plami","Qurilmalar umumiy majmuasi","Tarmoqli aloqa qurilmalari majmui"],["Qaysi ma’lumotlar bazasi modeli daraxt shaklida tuziladi?","Iyerarxik model","Relyatsion model","Tarmoqli model","Matritsali model"],["Jadvallar asosida qurilgan ma’lumotlar bazasi modeli qaysi?","Relyatsion model","Iyerarxik model","Tarmoqli model","Matritsali model"],["Grafik tuzilmaga asoslangan va ko‘p bog‘lanishli model qaysi?","Tarmoqli model","Iyerarxik model","Relyatsion model","Matritsali model"],["Obyektga yo‘naltirilgan modelda ma’lumot qanday shaklda saqlanadi?","Obyektlar ko‘rinishida","Jadvallar ko‘rinishida","Daraxtlar ko‘rinishida","Ro‘yxatlar ko‘rinishida"],["Relyatsion jadvaldagi ustun nima deb ataladi?","Maydon yoki atribut","Yozuv yoki qator","Kalit yoki indeks","Jadval yoki fayl"],["Relyatsion jadvaldagi bitta satr nima deb ataladi?","Yozuv yoki kortej","Maydon yoki ustun","Kalit yoki indeks","Jadval yoki fayl"],["Jadvaldagi yozuvni yakka aniqlovchi maydon qanday ataladi?","Birlamchi kalit","Tashqi kalit","Oddiy maydon","Mantiqiy indeks"],["Boshqa jadval kalitiga murojaat qiluvchi maydon qanday ataladi?","Tashqi kalit","Oddiy indeks","Birlamchi kalit","Mantiqiy maydon"],["Relyatsion bazalarda eng ko‘p qo‘llanadigan bog‘lanish turi qaysi?","Bir ko‘pga bog‘lanish","Bir birga bog‘lanish","Ko‘p ko‘pga bog‘lanish","Ichki tashqi bog‘lanish"],["Jadvallar orasidagi bog‘lanish nima orqali amalga oshiriladi?","Kalit maydonlar orqali","Jadval nomlari orqali","Yozuv sonlari orqali","Shakl oynalari orqali"],["MBBT qisqartmasi qanday ma’noni bildiradi?","Ma’lumotlar bazasini boshqarish tizimi","Ma’lumotlar bazasini bog‘lash tartibi","Ma’lumot birliklarini belgilash tizimi","Ma’lumotlar blokini birlashtirish tizimi"],["Quyidagi dasturlardan qaysi biri MBBT hisoblanadi?","Microsoft Access","Microsoft Outlook","Adobe Photoshop","Windows Explorer"],["Erkin va ochiq kodli MBBT qaysilar hisoblanadi?","MySQL va PostgreSQL","Oracle va Informix","Access va FoxPro","Excel va Project"],["Yirik korporativ tizimlarda qaysi tijorat MBBT ishlatiladi?","Oracle Database","Access Database","SQLite Database","FoxPro Database"],["MS Access qaysi dasturiy paket tarkibiga kiradi?","Microsoft Office paketiga","Google Workspace paketiga","Adobe Creative paketiga","Open Graphics paketiga"],["MBBT ning asosiy vazifasi nimadan iborat?","Ma’lumotlarni saqlash va boshqarish","Rasmlarni tahrirlash va saqlash","Tarmoqni sozlash va doimiy tekshirish","Matnlarni yozish va formatlash"],["Bazadan kerakli ma’lumotni tanlab olish nima deb ataladi?","So‘rov yoki zapros","Shakl yoki forma","Hisobot yoki report","Jadval yoki tablitsa"],["SQL qisqartmasi qanday ma’noni bildiradi?","Strukturalashgan so‘rovlar tili","Standartlashgan qidiruv tili","Sinxronlashgan so‘rovlar tizimi","Soddalashgan ma’lumotlar tili"],["SQL da ma’lumotlarni tanlash uchun qaysi buyruq ishlatiladi?","SELECT buyrug‘i","INSERT buyrug‘i","UPDATE buyrug‘i","DELETE buyrug‘i"],["Jadvalga yangi yozuv qo‘shuvchi SQL buyrug‘i qaysi?","INSERT INTO","SELECT FROM","UPDATE SET","DELETE FROM"],["Jadvaldagi mavjud ma’lumotni o‘zgartiruvchi buyruq qaysi?","UPDATE buyrug‘i","INSERT buyrug‘i","SELECT buyrug‘i","CREATE buyrug‘i"],["Jadvaldan yozuvni o‘chirish uchun qaysi buyruq ishlatiladi?","DELETE buyrug‘i","UPDATE buyrug‘i","INSERT buyrug‘i","ALTER buyrug‘i"],["SELECT buyrug‘ida shart qaysi kalit so‘z bilan beriladi?","WHERE kalit so‘zi","ORDER kalit so‘zi","VALUES kalit so‘zi","TABLE kalit so‘zi"],["Ma’lumot kiritish uchun mo‘ljallangan qulay oyna qanday ataladi?","Shakl yoki forma","Hisobot yoki report","So‘rov yoki filtr","Makros yoki modul"],["Chop etishga tayyor hujjat shaklida natija beruvchi obyekt qaysi?","Hisobot vositasi","So‘rov vositasi","Shakl vositasi","Makros vositasi"],["Big Data atamasining o‘zbekcha muqobili qaysi?","Katta hajmdagi ma’lumotlar","Kichik hajmdagi ma’lumotlar","Yopiq tuzilmali ma’lumotlar","Tarqalgan tarmoqli ma’lumotlar"],["Big Data ning “Volume” belgisi nimani anglatadi?","Ma’lumotlar hajmini","Ma’lumotlar tezligini","Ma’lumotlar turlarini","Ma’lumotlar manbasini"],["Big Data ning “Velocity” belgisi nimani anglatadi?","Ma’lumotlar tezligini","Ma’lumotlar hajmini","Ma’lumotlar turlarini","Ma’lumotlar sifatini"],["Big Data ning “Variety” belgisi nimani anglatadi?","Turlar xilma-xilligini","Yozuvlar yangilanishini","Jadvallar bog‘lanishini","Hisobotlar aniqligini"],["Tahlil uchun yig‘ilgan yagona ma’lumotlar ombori qanday ataladi?","Data Warehouse","Data Recovery","Data Transfer","Data Protocol"],["Ma’lumotlar ombori ma’lumotlarni qaysi manbalardan yig‘adi?","Turli operatsion tizimlardan","Yagona matnli jadval faylidan","Faqat tashqi qattiq disklardan","Faqat bosma hisobotlardan"],["OLAP tizimlari asosan qanday vazifani bajaradi?","Ko‘p o‘lchovli tahlil","Oddiy matnli tahrir","Tez tarmoqli uzatish","Doimiy zaxira nusxalash"],["Data Mining atamasi nimani bildiradi?","Ma’lumotlardan bilim qazib olish","Ma’lumotlarni tarmoqqa uzatib berish","Ma’lumotlarni diskka yozib qo‘yish","Ma’lumotlardan nusxa olib saqlash"],["Biznes-tahlil (BI) vositalaridan biri qaysi?","Microsoft Power BI","Microsoft Office Word","Adobe Acrobat Reader","Corel Graphics Suite"],["Algoritm tushunchasi deb nimaga aytiladi?","Amallar aniq ketma-ketligi","Dasturlar umumiy to‘plami","Jadvallar bog‘langan tizimi","Buyruqlar tasodifiy tanlovi"],["Algoritmning har bir qadami tushunarli bo‘lishi qaysi xossa?","Aniqlik xossasi","Diskretlik xossasi","Ommaviylik xossasi","Birlamchilik xossasi"],["Algoritmning alohida qadamlarga bo‘linishi qanday xossa?","Diskretlik xossasi","Ommaviylik xossasi","Natijaviylik xossasi","Cheklanganlik xossasi"],["Algoritmning bir turdagi masalalarga yaroqliligi qanday xossa?","Ommaviylik xossasi","Diskretlik xossasi","Natijaviylik xossasi","Tushunarlilik xossasi"],["Algoritm oxirida natija olinishi qanday xossa deb ataladi?","Natijaviylik xossasi","Diskretlik xossasi","Ommaviylik xossasi","Tushunarlilik xossasi"],["Amallar birin-ketin bajariladigan algoritm turi qaysi?","Chiziqli algoritm","Shartli algoritm","Tsiklik algoritm","Rekursiv algoritm"],["Shartga qarab yo‘l tanlovchi algoritm turi qanday ataladi?","Tarmoqlanuvchi algoritm","Takrorlanuvchi algoritm","Umumlashtiruvchi algoritm","Ketma-ketlashgan algoritm"],["Bir amal ko‘p marta bajariladigan algoritm turi qaysi?","Takrorlanuvchi algoritm","Tarmoqlanuvchi algoritm","Birlashtiruvchi algoritm","Umumlashtiruvchi algoritm"],["Blok-sxemada shart tekshirish qaysi shakl bilan tasvirlanadi?","Romb shakli bilan","Oval shakli bilan","Doira shakli bilan","Kvadrat shakli bilan"],["Blok-sxemada algoritm boshlanishi qaysi shakl bilan belgilanadi?","Oval shakli bilan","Romb shakli bilan","Doira shakli bilan","Kvadrat shakli bilan"],["Blok-sxemada hisoblash amali qaysi shakl bilan ko‘rsatiladi?","To‘rtburchak shakli","Parallelogramm shakli","Uchburchak shakli","Trapetsiya shakli"],["Quyidagi atamalardan qaysi biri dasturlash tili hisoblanadi?","Python tili","Access bazasi","Windows tizimi","Excel jadvali"],["VBA dasturlash tili asosan qaysi paketda ishlatiladi?","Microsoft Office paketida","Adobe Creative paketida","Google Android paketida","Open Source paketida"],["Dastur matnini butunligicha mashina tiliga o‘giruvchi vosita qaysi?","Kompilyator dasturi","Interpretator dasturi","Dispetcher dasturi","Konfigurator dasturi"],["Dastur satrlarini ketma-ket tarjima qilib bajaruvchi vosita qaysi?","Interpretator dasturi","Kompilyator dasturi","Dispetcher dasturi","Konfigurator dasturi"],["“Axborot tizimi” atamasi nimani anglatadi?","Ma’lumotlarni qayta ishlash majmuasi","Hujjatlarni saqlash shkafi tizimi","Kompyuterlarni ulash kabeli turi","Dasturlarni sinash muhiti vositasi"],["Boshqaruv darajalari bo‘yicha tasnifda eng yuqori daraja qaysi?","Strategik boshqaruv darajasi","Operativ boshqaruv darajasi","Texnik boshqaruv darajasi","Nazorat boshqaruv darajasi"],["Operativ darajadagi axborot tizimlari asosan nimani bajaradi?","Kundalik amallarni qayd etadi","Uzoq muddatli reja tuzadi","Yuqori rahbarga tahlil beradi","Yangi bilimlarni ishlab chiqadi"],["Funksional belgisi bo‘yicha axborot tizimlari qanday ajratiladi?","Sohalar faoliyati turlari bo‘yicha","Texnik qurilma narxi bo‘yicha","Dastur yozilgan tili bo‘yicha","Xodimlar yoshi darajasi bo‘yicha"],["Axborot tizimida “apparat ta’minoti” nimani bildiradi?","Texnik qurilmalar majmuasi","Dasturiy mahsulotlar majmuasi","Huquqiy hujjatlar majmuasi","Xodimlar malakasi majmuasi"],["Korxonaning barcha bo‘limlarini qamrab oluvchi tizim qanday nomlanadi?","Integratsiyalashgan axborot tizimi","Mahalliy hisob-kitob yuritish tizimi","Alohida ofis dasturlari tizimi","Yakka foydalanuvchi ish tizimi"],["Tasnifda “avtomatlashtirish darajasi” nimani ko‘rsatadi?","Inson aralashuvi ulushini","Ma’lumot hajmi o‘lchovini","Tarmoq tezligi darajasini","Dastur narxi miqdorini"],["Axborot tizimining asosiy vazifasi nimadan iborat?","Boshqaruvni axborot bilan ta’minlash","Mahsulotni tashqi bozorga olib chiqish","Xodimlarni doimiy ishga qabul qilish","Binolarni qurib ishga tushirish"],["Real vaqt tizimi boshqa tizimlardan nimasi bilan ajraladi?","Zudlik bilan javob berishi","Hisobotni yilda berishi","Ma’lumotni arxivda saqlashi","Hujjatni qog‘ozda chiqarishi"],["ERP qisqartmasi o‘zbek tilida nimani anglatadi?","Korxona resurslarini rejalashtirish","Mijozlar bilan munosabatni boshqarish","Ta’minot zanjirini to‘liq boshqarish","Kadrlar faoliyatini doimiy boshqarish"],["CRM tizimi asosan nimani boshqaradi?","Mijozlar bilan munosabatlarni","Omborlardagi tovar qoldig‘ini","Ishlab chiqarish quvvatini","Xodimlar mehnat unumdorligini"],["DSS qisqartmasi qaysi iborani bildiradi?","Decision Support System","Data Storage Service","Digital Service Standard","Direct Sales System"],["MIS tizimi rahbariyat uchun nima tayyorlaydi?","Muntazam boshqaruv hisobotlarini","Yangi dasturiy modullarning kodini","Texnik qurilmalar chizmalarini","Mijozlar uchun reklama matnini"],["OLTP tizimlari qanday amallarni bajaradi?","Kundalik tranzaksiyalarni qayd etish","Uzoq muddatli chuqur tahlil o‘tkazish","Murakkab bashoratlarni oldindan hisoblash","Strategik qarorlarni mustaqil tanlash"],["SCM tizimi nimani boshqarish uchun qo‘llanadi?","Ta’minot zanjiri jarayonlarini","Mijozlar murojaatlari oqimini","Xodimlar malakasi oshishini","Buxgalteriya hisobi yozuvlarini"],["HRM tizimi qaysi sohaga tegishli hisoblanadi?","Kadrlar resurslarini boshqarish","Moliyaviy oqimlarni boshqarish","Ishlab chiqarishni boshqarish","Transport yo‘llarini boshqarish"],["ERP tizimining asosiy afzalligi sifatida nima ko‘rsatiladi?","Yagona ma’lumotlar bazasi","Alohida qog‘oz jurnallar","Faqat ombor hisoboti","Ko‘p nusxadagi hujjatlar"],["Mijozlar bazasi va sotuv tarixini yuritadigan tizim qaysi?","CRM tizimi","SCM tizimi","HRM tizimi","OLTP tizimi"],["Qaysi tizim rahbarga muqobil variantlarni tanlashda yordam beradi?","DSS tizimi","OLTP tizimi","SCM tizimi","HRM tizimi"],["Axborot tizimining hayotiy sikli qaysi bosqichdan boshlanadi?","Talablarni tahlil qilish","Tizimni joriy qilish","Dasturni sinab ko‘rish","Tizimni ishdan chiqarish"],["“Texnik topshiriq” bosqichida asosan nima tayyorlanadi?","Tizimga qo‘yilgan talablar","Dasturning tayyor kodlari","Foydalanuvchi uchun qo‘llanma","Serverlarning texnik pasporti"],["“Joriy etish” bosqichida nima amalga oshiriladi?","Tizim amalda ishga tushiriladi","Talablar yangidan to‘planadi","Loyiha g‘oyasi tanlanadi","Hujjatlar arxivga topshiriladi"],["Kaskadli modelning asosiy xususiyati nimada?","Bosqichlar ketma-ket bajariladi","Bosqichlar takror aylanadi","Bosqichlar birga boshlanadi","Bosqichlar tasodifiy tanlanadi"],["Tizim ishga tushgandan keyingi bosqich qanday nomlanadi?","Texnik xizmat ko‘rsatish","Dastlabki talablar tahlili","Loyiha eskizini tuzish","Bozorni oldindan o‘rganish"],["Loyihalashda prototip nima uchun yaratiladi?","Tizim namunasini ko‘rsatish","Xodimlar malakasini oshirish","Ma’lumotlarni zaxiralash","Qurilmalarni ta’mirlash"],["Texnik-iqtisodiy asoslash bosqichida asosan nima baholanadi?","Loyiha foydasi va xarajati","Dastur kodining uslubi","Xodimlar ovqatlanish jadvali","Serverning tashqi ko‘rinishi"],["Loyihalashda “TZ” qisqartmasi nimani bildiradi?","Texnik topshiriq","Tizimli tahlil","Tarmoq zaxirasi","Texnologik zanjir"],["“Elektron hukumat” tushunchasi nimani anglatadi?","Davlat xizmatlarini elektron ko‘rsatish","Xususiy do‘konlarni internetga ulash","Maktablarni kompyuter bilan jihozlash","Banklarni yagona tarmoqqa birlashtirish"],["G2C modeli qaysi tomonlar o‘rtasidagi aloqani bildiradi?","Davlat va fuqaro","Davlat va biznes","Davlat va davlat","Davlat va xodim"],["G2B modeli qaysi sohaga qaratilgan?","Davlat va tadbirkorlik","Davlat va oddiy fuqarolar","Davlat va o‘z xodimlari","Davlat va umumiy maktablar"],["G2E modeli kimlar bilan o‘zaro aloqani ifodalaydi?","Davlat xizmatchilari bilan","Xorijiy investorlar bilan","Xususiy korxonalar bilan","Oddiy fuqarolar bilan"],["G2G modeli qanday aloqani ifodalaydi?","Idoralarning o‘zaro aloqasi","Fuqarolar bilan bevosita aloqasi","Tadbirkorlar bilan ishchi aloqasi","Xodimlar bilan ichki aloqasi"],["my.gov.uz portali qanday vazifani bajaradi?","Davlat xizmatlarini onlayn ko‘rsatadi","Soliq to‘lovlarini faqat hisoblaydi","Bank kartalarini masofadan chiqaradi","Oliy ta’lim darslarini o‘tkazadi"],["Davlat xizmatlari markazlari asosan nima bilan shug‘ullanadi?","Xizmatlarni yagona joyda ko‘rsatish","Mahsulotlarni chakana savdoda sotish","Talabalarni amaliyotga yo‘naltirish","Kompyuterlarni ta’mirlashga qabul qilish"],["Elektron raqamli imzo qanday vazifani bajaradi?","Hujjat egasini tasdiqlaydi","Hujjat hajmini kichraytiradi","Hujjat matnini tarjima qiladi","Hujjat nusxasini chop etadi"],["“Identifikatsiya kaliti” nima uchun kerak bo‘ladi?","Foydalanuvchini aniqlash uchun","Fayllarni zichlashtirish uchun","Tarmoqni tezlashtirish uchun","Hujjatni bosib chiqarish uchun"],["ERI kalitini qaysi tashkilot rasmiy beradi?","Ro‘yxatga olish davlat markazi","Aloqa vazirligi bo‘limi","Bandlik agentligi markazi","Statistika qo‘mitasi bo‘limi"],["Elektron hukumatning fuqaro uchun asosiy foydasi nimada?","Vaqt va xarajat tejalishi","Soliq stavkasi oshishi","Hujjat sonining ko‘payishi","Navbat vaqtining uzayishi"],["“Bulutli texnologiya” tushunchasi nimani anglatadi?","Masofadagi serverlardan foydalanish","Mahalliy qattiq diskdan foydalanish","Qog‘oz arxividan bevosita foydalanish","Bitta shaxsiy kompyuterdan foydalanish"],["Bulutli xizmatlarning asosiy afzalligi nimada?","Istalgan joydan kirish imkoni","Faqat ofisdan kirish imkoni","Doimiy qurilma sotib olish","Katta server xonasi kerakligi"],["IaaS xizmat modeli nimani taqdim etadi?","Virtual infratuzilma resurslarini","Tayyor amaliy dastur to‘plamini","Dastur yaratish platformasini","Qog‘oz hisobot shakllarini"],["SaaS modelida foydalanuvchi nimani oladi?","Tayyor amaliy dasturni","Bo‘sh virtual serverni","Dastur yaratish muhitini","Ma’lumot saqlash diskini"],["PaaS modeli asosan kimga mo‘ljallangan?","Dastur ishlab chiquvchilarga","Ombor nazoratchi xodimlariga","Oddiy buxgalter xodimlariga","Maktab o‘qituvchi xodimlariga"],["IaaS, PaaS va SaaS modellari orasidagi farq nimada?","Xizmat ko‘rsatish darajasida","Server joylashgan davlatda","Internet tezligi birligida","Foydalanuvchi yoshi guruhida"],["Ommaviy bulut qanday xususiyatga ega?","Barcha foydalanuvchilarga ochiq","Faqat bitta korxonaga tegishli","Ikki modelni birlashtirgan","Hech qanday tarmoqqa ulanmagan"],["Xususiy bulut asosan kimga xizmat qiladi?","Bitta tashkilotning o‘ziga","Barcha internet foydalanuvchilariga","Bir nechta davlat idorasiga","Faqat uy foydalanuvchilariga"],["Gibrid bulut nimani o‘zida birlashtiradi?","Ommaviy va xususiy bulutni","Ikki xil tarmoq kabelini","Server va printer ishini","Disk va operativ xotirani"],["Virtualizatsiya nimani yaratishga xizmat qiladi?","Virtual mashinalar muhitini","Qog‘oz hujjatlar arxivini","Simli tarmoq kabelini","Mexanik qurilma korpusini"],["Google Drive, OneDrive va Dropbox qanday xizmatlar hisoblanadi?","Bulutda ma’lumot saqlash","Tarmoqda o‘yin o‘ynash","Hujjatni qog‘ozda chiqarish","Kompyuterni himoya qilish"],["Hamkorlikda ishlash xizmatlari qanday imkoniyat beradi?","Hujjatni birgalikda tahrirlash","Hujjatni yolg‘iz tahrirlash","Hujjatni qog‘ozda ko‘chirish","Hujjatni arxivda saqlash"],["“Blokcheyn” atamasining o‘zbekcha ma’nosi qanday?","Bloklar zanjiri","Ochiq kalitlar","Markaziy server","Raqamli imzolar"],["Blokcheynda har bir blok oldingisiga nima orqali bog‘lanadi?","Xesh qiymati","Raqamli imzo","Vaqt belgisi","Ochiq kalit"],["Axborot tizimlarida DLT qisqartmasi nimani anglatadi?","Taqsimlangan reyestr texnologiyasi","Markazlashgan ma’lumotlar bazasi","Raqamli hujjat almashinuvi","Elektron to‘lovlar tizimlari"],["PoW konsensus mexanizmining o‘zbekcha nomi qanday?","Ishning isboti","Ulushning isboti","Vaqtning isboti","Hajmning isboti"],["PoS mexanizmida blok yaratuvchi nima asosida tanlanadi?","Egalik ulushi","Hisoblash quvvati","Tarmoq tezligi","Disk xotirasi"],["Blokcheynda xeshlash asosan nima uchun qo‘llaniladi?","Ma’lumot yaxlitligini tekshirish","Ma’lumot hajmini kamaytirish","Foydalanuvchi huquqini belgilash","Tarmoq tezligini oshirish"],["Blokcheyn tarmog‘ining markazlashmaganligi aslida nimani bildiradi?","Yagona markazning yo‘qligi","Bitta serverda saqlanishi","Qog‘oz hujjatlarning yo‘qligi","Yuqori hisoblash tezligi"],["Blokcheynga yozilgan ma’lumotning asosiy xususiyati qanday?","Keyin o‘zgartirib bo‘lmasligi","Oson tahrirlanib turishi","Tezda o‘chirib tashlanishi","Faqat administrator ko‘rishi"],["Bitcoin tarmog‘i qaysi konsensus mexanizmidan foydalanadi?","Proof of Work","Proof of Stake","Proof of Space","Proof of Burn"],["Blokcheynda yangi blok yaratuvchi qatnashchilar qanday ataladi?","Mayner tugunlari","Mijoz ilovalari","Server adminlari","Tarmoq operatori"],["Blokcheyn ta’minot zanjirida nima uchun qo‘llaniladi?","Mahsulot yo‘lini kuzatish","Ish haqini hisoblash","Reklama matnini yozish","Omborni jihozlash ishlari"],["Ochiq blokcheyn tarmog‘iga kim ulanishi mumkin?","Istalgan foydalanuvchi","Tanlangan adminlar","Davlat tashkilotlari","Bank mutaxassislari"],["Blokcheynda tranzaksiyalar qaysi tuzilmada saqlanadi?","Bloklar ichida","Jadval ustunida","Papka tarkibida","Fayl oxirida"],["Smart-kontraktning oddiy shartnomadan asosiy farqi nimada?","Avtomatik bajarilishi","Qo‘lda tasdiqlanishi","Yiliga yangilanishi","Bankda saqlanishi"],["Smart-kontraktlar birinchi bo‘lib qayerda keng tarqaldi?","Ethereum tarmog‘ida","Bitcoin tarmog‘ida","Litecoin tarmog‘ida","Monero tarmog‘ida"],["Kripto-hamyonning maxfiy kaliti nima uchun kerak?","Tranzaksiyani imzolash uchun","Hamyonni to‘ldirib turish uchun","Narxni aniq belgilash uchun","Tarmoqqa tezda ulanish uchun"],["Dunyodagi birinchi kriptovalyuta qanday nomlanadi?","Bitcoin valyutasi","Ethereum valyutasi","Litecoin valyutasi","Ripple valyutasi"],["Moliya sohasida CBDC qisqartmasi nimani bildiradi?","Markaziy bank raqamli valyutasi","Tijorat bankining elektron hamyoni","Raqamli hamyonning maxfiy kaliti","Xalqaro to‘lov kartasi tizimi"],["Kriptoaktivlar orasida NFT qanday aktiv hisoblanadi?","Takrorlanmaydigan raqamli aktiv","Almashtiriladigan to‘lov vositasi","Shifrlanmagan ochiq ma’lumot","Markazlashgan bank omonati"],["Internetga ulanmagan kripto-hamyon qanday ataladi?","Sovuq hamyon","Issiq hamyon","Ochiq hamyon","Mobil hamyon"],["Ethereum tarmog‘ining o‘z valyutasi qanday nomlanadi?","Efir tangasi","Tether tangasi","Ripple tangasi","Bitkoin tangasi"],["Kripto-mayning jarayonida nima amalga oshiriladi?","Yangi bloklar yaratiladi","Eski hisoblar o‘chiriladi","Ochiq kalitlar sotiladi","Narxlar birjada belgilanadi"],["Kripto-birjaning asosiy vazifasi nimadan iborat?","Kriptoaktivlar almashinuvi","Soliq hisob-kitoblari","Bank kreditlashtirishi","Davlat ro‘yxatlashtirishi"],["Haqiqiy aktivni raqamli tokenga aylantirish qanday ataladi?","Tokenizatsiya jarayoni","Simmetrik shifrlash jarayoni","Uzoq arxivlash jarayoni","Tezkor indekslash jarayoni"],["Kripto-hamyonni tiklash uchun nima saqlanishi kerak?","Maxfiy seed-ibora","Ochiq blok manzili","Bank hisob raqami","Oddiy brauzer tarixi"],["B2C modeli qanday savdoni ifodalaydi?","Biznesdan iste’molchiga","Biznesdan tadbirkorga","Davlatdan iste’molchiga","Tadbirkordan davlatga"],["C2C modeli qanday savdoni ifodalaydi?","Iste’molchidan iste’molchiga","Iste’molchidan tadbirkorga","Tashkilotdan iste’molchiga","Tashkilotdan tadbirkorga"],["B2G modelida savdo kim bilan amalga oshiriladi?","Davlat tashkilotlari bilan","Xususiy iste’molchilar bilan","Mahalliy tadbirkorlar bilan","Xorijiy sayyohlar bilan"],["Onlayn do‘konda tanlangan mahsulotlar qayerga joylanadi?","Elektron savatga","Elektron pochtaga","Elektron hamyonga","Elektron jadvalga"],["Marketpleys qanday savdo maydoni hisoblanadi?","Ko‘p sotuvchili platforma","Bitta sotuvchili platforma","Yopiq korporativ platforma","Davlat monopol platformasi"],["Click va Payme qanday tizimlarga misol bo‘ladi?","Elektron to‘lov tizimlari","Elektron pochta tizimlari","Elektron hujjat tizimlari","Elektron kutubxona tizimlari"],["Plastik kartadagi PIN-kod nima uchun kerak?","Egasini tasdiqlash uchun","Balansni oshirish uchun","Chekni chiqarish uchun","Kartani bezash uchun"],["Elektron hamyon asosan nima uchun ishlatiladi?","Onlayn to‘lovlarni bajarish","Tovar zaxirasini hisoblash","Reklama roliklarini tayyorlash","Sayt sahifalarini joylashtirish"],["Mobil tijorat nimaga asoslangan savdo hisoblanadi?","Mobil qurilmalardagi savdo","Statsionar kompyuterdagi savdo","Qog‘oz kataloglardagi savdo","Televizor ekranidagi savdo"],["SEO ning asosiy maqsadi nimadan iborat?","Saytni qidiruvda yuqoriga chiqarish","Saytni viruslardan himoya qilish","Saytni serverga joylash jarayoni","Saytni butunlay yangi dizaynga o‘tkazish"],["Internet-marketingda kontekstli reklama qayerda joylanadi?","Qidiruv natijalari sahifasida","Qog‘oz gazeta sahifasida","Televizor dasturlari oralig‘ida","Radio eshittirishlari oralig‘ida"],["Elektron tijoratning sotuvchi uchun afzalligi nimada?","Xarajatlarning kamayishi","Ijara to‘lovining oshishi","Mijozlar sonining qisqarishi","Sotuv hajmining pasayishi"],["Elektron tijoratda logistika xizmati nimani ta’minlaydi?","Tovarni yetkazib berishni","Saytni ishlab chiqishni","Reklama matnini yozishni","To‘lovni qabul qilishni"],["Ma’lumotni faqat ruxsat etilganlar ko‘rishi qanday tamoyil?","Konfidensiallik tamoyili","Foydalanuvchanlik tamoyili","Ishonchlilik tamoyili","Uzluksizlik tamoyili"],["Ma’lumotning o‘zgartirilmaganligi qaysi tamoyil bilan bog‘liq?","Yaxlitlik tamoyili","Ochiqlik tamoyili","Tezkorlik tamoyili","Qulaylik tamoyili"],["Simmetrik shifrlashda nechta kalit ishlatiladi?","Bitta maxfiy kalit","Ikkita ochiq kalit","Uchta turli kalit","To‘rtta qisqa kalit"],["Asimmetrik shifrlashda qanday kalitlar juftligi ishlatiladi?","Ochiq va maxfiy kalit","Uzun va qisqa kalit","Asosiy va zaxira kalit","Statik va dinamik kalit"],["Xesh funksiyasining natijasi qanday bo‘ladi?","Doimiy uzunlikdagi qiymat","O‘zgaruvchan uzunlikdagi qiymat","Qayta tiklanadigan qiymat","Shifrdan ochiladigan qiymat"],["Fishing hujumi asosan nimaga qaratilgan?","Maxfiy ma’lumotlarni o‘g‘irlashga","Tarmoq tezligini sezilarli oshirishga","Dastur xatolarini tezda tuzatishga","Fayl hajmini avtomatik kichraytirishga"],["Kompyuterni viruslardan himoya qiluvchi dastur qaysi?","Antivirus dasturi","Arxivator dasturi","Brauzer dasturi","Drayver dasturi"],["O‘zini foydali dastur sifatida yashiradigan zararli dastur qaysi?","Troyan dasturi","Arxiv dasturi","Drayver dasturi","Brauzer dasturi"],["Zaxira nusxalash asosan nimadan himoya qiladi?","Ma’lumot yo‘qolishidan","Tarmoq sekinlashuvidan","Parol murakkabligidan","Reklama ko‘payishidan"],["Ishonchli parol qanday bo‘lishi talab etiladi?","Uzun va murakkab","Oddiy va yodlanuvchan","Qisqa va takroriy","Sodda va ketma-ket"],["DDoS hujumi natijasida onlayn xizmat qanday holatga tushadi?","Ishdan chiqib qoladi","Tezroq ishlab turadi","Avtomatik zaxira oladi","Mustaqil yangilanib ketadi"],["Axborot xavfsizligi qanday hujjatlar bilan tartibga solinadi?","Qonun va standartlar","Reklama va e’lonlar","Kitob va qo‘llanmalar","Maqola va taqdimotlar"]];
+const N=RAW.length, BS=25, NB=Math.ceil(N/BS);
+const GRADES=[[86,5,"a'lo"],[71,4,"yaxshi"],[56,3,"qoniqarli"],[0,2,"qoniqarsiz"]];
+const SESSION={n:50,min:70};
+const K='informatika-quiz-v1';
+const L='ABCD';
+const app=document.getElementById('app');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).toLowerCase().replace(/[‘’ʻʼ`´']/g,"'");
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const range=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
+const pct=(a,b)=>b?Math.round(a*100/b):0;
+const grade=p=>GRADES.find(g=>p>=g[0]);
+const mmss=s=>{s=Math.max(0,Math.round(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(x).padStart(2,'0')};
+const fdate=t=>{const d=new Date(t);return d.getDate().toString().padStart(2,'0')+'.'+String(d.getMonth()+1).padStart(2,'0')+'.'+d.getFullYear()+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
+
+let S={};
+function load(){try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){S={}}fix()}
+function fix(){if(!S||typeof S!=='object')S={};S.q=S.q||{};S.h=S.h||[];S.b=S.b||{};S.ord=S.ord||'seq';S.qs=S.qs||1}
+function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
+load();
+
+function rec(id,ok){const r=S.q[id]||(S.q[id]={u:0,t:0,x:0,k:0});r.u++;if(ok){r.t++;r.k++}else{r.x++;r.k=0}r.d=Date.now()}
+const st=id=>{const r=S.q[id];if(!r)return 0;if(r.k>=2)return 3;if(r.k===0&&r.x>0)return 2;return 1};
+const mastered=()=>range(1,N).filter(i=>st(i)===3).length;
+const wrongIds=()=>range(1,N).filter(i=>st(i)!==3&&S.q[i]&&S.q[i].x>0);
+const markIds=()=>range(1,N).filter(i=>S.b[i]);
+const optText=(id,o)=>RAW[id-1][1+o];
+
+function applyPrefs(){document.documentElement.style.setProperty('--qs',S.qs);if(S.th)document.documentElement.setAttribute('data-theme',S.th)}
+applyPrefs();
+
+/* ---------- HOME ---------- */
+function home(){
+  const m=mastered(), w=wrongIds().length, b=markIds().length;
+  const e=S.e;
+  let res='';
+  if(e){const a=Object.keys(e.a).length;const left=e.end?mmss((e.end-Date.now())/1000):'cheklovsiz';
+    res=`<div class="resume"><span><b>Tugallanmagan sessiya:</b> ${a}/${e.ids.length} ta javob, qolgan vaqt ${esc(left)}</span><span class="cta"><a class="btn sm" href="#imtihon">Davom ettirish</a><button class="btn sm" data-act="dropexam">Bekor qilish</button></span></div>`}
+  const rows=range(1,NB).map(bk=>{const ids=range((bk-1)*BS+1,Math.min(bk*BS,N));const mm=ids.filter(i=>st(i)===3).length;
+    return `<button class="row" data-go="mashq-${bk}" aria-label="${bk}-blok, ${ids[0]}–${ids[ids.length-1]} savollar, ${mm} ta o'zlashtirilgan"><b>${ids[0]}–${ids[ids.length-1]}</b><span class="cells">${ids.map(i=>`<i class="s${st(i)}"></i>`).join('')}</span><em>${mm}</em></button>`}).join('');
+  app.innerHTML=`
+  <header class="band pad"><div class="wrap">${res}<div class="hero">
+    <div>
+      <h1>Informatika testlari</h1>
+      <p class="sub">Sessiyaga tayyorgarlik · ${N} ta savol</p>
+      <div class="big">${m}<small> / ${N} o'zlashtirildi</small></div>
+      <div class="meter"><i style="width:${pct(m,N)}%"></i></div>
+      <div class="cta">
+        <button class="btn pri" data-act="exam">Sessiya: ${SESSION.n} savol · ${SESSION.min} daqiqa</button>
+        <a class="btn ghost" href="#mashq-${firstOpenBlock()}">Mashqni davom ettirish</a>
+      </div>
+      <details class="opts"><summary>Boshqa variant</summary>
+        <div class="optsrow">
+          <label>Savollar soni<select id="exn">${[25,50,100,300].map(n=>`<option ${n===SESSION.n?'selected':''}>${n}</option>`).join('')}</select></label>
+          <label>Vaqt, daqiqa (0 = cheklovsiz)<input id="exm" type="number" min="0" max="600" value="${SESSION.min}" inputmode="numeric"></label>
+          <button class="btn sm" data-act="examc" style="background:var(--lime);color:#00332b;border:0">Boshlash</button>
+        </div></details>
+    </div>
+    <div>
+      <div class="map">${rows}</div>
+      <div class="legend"><span><i style="background:rgba(255,255,255,.13)"></i>ishlanmagan</span><span><i style="background:#5f9c86"></i>o'rganilmoqda</span><span><i style="background:var(--coral)"></i>xato qilingan</span><span><i style="background:var(--lime)"></i>o'zlashtirilgan (2 marta ketma-ket to'g'ri)</span></div>
+    </div>
+  </div></div></header>
+  <section class="sec pad"><div class="wrap">
+    <div class="cards">
+      <a class="card" href="#xatolar"><span class="n">${w}</span><h3>Xatolar ustida ishlash</h3><p>Xato qilingan va hali o'zlashtirilmagan savollar</p></a>
+      <a class="card" href="#belgilar"><span class="n">${b}</span><h3>Belgilangan savollar</h3><p>Yulduzcha qo'yilgan qiyin savollar</p></a>
+      <a class="card" href="#savollar"><span class="n">${N}</span><h3>Barcha savollar</h3><p>To'g'ri javoblari bilan, qidiruv va raqam bo'yicha</p></a>
+      <a class="card" href="#statistika"><span class="n">${S.h.length}</span><h3>Statistika</h3><p>Sessiyalar tarixi, bloklar va eng qiyin savollar</p></a>
+    </div>
+    <div class="tools">
+      <span class="note">Mashq tartibi:</span>
+      <button class="btn sm" data-act="ord">${S.ord==='seq'?'Tartib bilan':'Aralash'}</button>
+      <span class="note">Shrift:</span>
+      <button class="btn sm" data-act="fs-" aria-label="Shriftni kichraytirish">A−</button><button class="btn sm" data-act="fs+" aria-label="Shriftni kattalashtirish">A+</button>
+      <button class="btn sm" data-act="theme">${{dark:'Tungi rejim',light:'Kunduzgi rejim'}[S.th]||'Mavzu: tizim bo\'yicha'}</button>
+    </div>
+  </div></section>
+  <footer class="foot pad"><div class="wrap">Natijalar faqat shu qurilmadagi brauzerda saqlanadi. Boshqa qurilmaga o'tkazish uchun <a href="#statistika">Statistika</a> bo'limidagi "Progressni ko'chirish"dan foydalaning.</div></footer>`;
+}
+function firstOpenBlock(){for(let bk=1;bk<=NB;bk++){if(range((bk-1)*BS+1,Math.min(bk*BS,N)).some(i=>st(i)!==3))return bk}return 1}
+
+/* ---------- PRACTICE ---------- */
+let P=null;
+function startPractice(kind,ids,title){
+  if(S.ord==='mix'||kind!=='blok')ids=kind==='blok'?shuf(ids):shuf(ids);
+  P={kind,title,ids,o:ids.map(()=>shuf([0,1,2,3])),i:0,a:{},ok:0,bad:0,done:false};
+}
+function practice(){
+  if(!P.ids.length){app.innerHTML=topbar(P.title,'')+`<div class="qwrap pad"><div class="empty">Bu ro'yxatda hozircha savol yo'q.<br><br><a class="btn" href="#">Bosh sahifaga</a></div></div>`;return}
+  if(P.done)return practiceEnd();
+  const i=P.i,id=P.ids[i],o=P.o[i],ans=P.a[i];
+  const opts=o.map((oo,j)=>{let c='';if(ans!==undefined){if(oo===0)c='ok';else if(ans===j)c='no'}
+    return `<button class="opt ${c}" data-opt="${j}" ${ans!==undefined?'disabled':''}><span class="k">${L[j]}</span><span>${esc(optText(id,oo))}</span></button>`}).join('');
+  let fb='';if(ans!==undefined)fb=o[ans]===0?'<div class="fb ok">To\'g\'ri!</div>':`<div class="fb no">Noto'g'ri. To'g'ri javob: ${L[o.indexOf(0)]}</div>`;
+  app.innerHTML=topbar(P.title,`<span class="timer" style="font-size:15px">✓ ${P.ok} · ✗ ${P.bad}</span>`,pct(i+(ans!==undefined?1:0),P.ids.length))+`
+  <div class="qwrap pad">
+    <div class="qmeta"><span>${i+1} / ${P.ids.length} · savol № ${id}</span>${starBtn(id)}</div>
+    <p class="q">${esc(RAW[id-1][0])}</p>
+    <div class="opts">${opts}</div>${fb}
+    <div class="nav"><a class="btn" href="#">Chiqish</a>${ans!==undefined?`<button class="btn pri" data-act="pnext">${i+1<P.ids.length?'Keyingi →':'Natijani ko\'rish'}</button>`:''}</div>
+    <p class="note" style="margin-top:18px">Klaviatura: 1–4 yoki A–D — javob, Enter — keyingi savol.</p>
+  </div>`;
+  if(ans!==undefined){const nb=app.querySelector('[data-act=pnext]');nb&&nb.focus()}
+}
+function practiceAnswer(j){const i=P.i;if(P.a[i]!==undefined)return;P.a[i]=j;const ok=P.o[i][j]===0;ok?P.ok++:P.bad++;rec(P.ids[i],ok);save();practice()}
+function practiceNext(){if(P.a[P.i]===undefined)return;if(P.i+1<P.ids.length){P.i++;practice();window.scrollTo(0,0)}else{P.done=true;practiceEnd()}}
+function practiceEnd(){
+  const n=P.ids.length,p=pct(P.ok,n),g=grade(p);
+  const wrong=P.ids.filter((id,i)=>P.o[i][P.a[i]]!==0);
+  app.innerHTML=topbar(P.title,'',100)+`<div class="qwrap pad">
+    <h2>Mashq yakunlandi</h2>
+    <div class="grade"><div class="g ${g[1]===2?'g2':''}">${g[1]}</div><div><b style="font-size:20px">${p}% — ${g[2]}</b><br><span class="note">${P.ok} ta to'g'ri, ${P.bad} ta xato</span></div></div>
+    <div class="cta">${wrong.length?`<button class="btn pri" data-act="redo">Xatolarni qayta ishlash (${wrong.length})</button>`:''}<button class="btn" data-act="again">Qaytadan</button><a class="btn" href="#">Bosh sahifa</a></div>
+    ${wrong.length?`<h3 style="margin:28px 0 6px">Xato qilingan savollar</h3>`+wrong.map(id=>`<div class="rv"><p><span class="nm">№ ${id}</span>${esc(RAW[id-1][0])}</p><div class="a ok">✓ ${esc(optText(id,0))}</div></div>`).join(''):''}
+  </div>`;
+  P._wrong=wrong;
+}
+function topbar(t,right,prog){return `<div class="top pad"><div class="wrap"><div class="topin"><a class="btn sm" href="#" aria-label="Bosh sahifa">←</a><span class="t">${esc(t)}</span>${right}</div>${prog!==undefined?`<div class="bar"><i style="width:${prog}%"></i></div>`:''}</div></div>`}
+function starBtn(id){return `<button class="star ${S.b[id]?'on':''}" data-star="${id}" aria-pressed="${!!S.b[id]}">${S.b[id]?'★ Belgilangan':'☆ Belgilash'}</button>`}
+
+/* ---------- EXAM ---------- */
+let tick=null;
+function newExam(n,min){
+  const ids=shuf(range(1,N)).slice(0,Math.min(n,N));
+  S.e={ids,o:ids.map(()=>shuf([0,1,2,3])),a:{},f:{},i:0,start:Date.now(),end:min>0?Date.now()+min*60000:0};
+  save();go('imtihon');
+}
+function exam(){
+  const e=S.e;if(!e){go('');return}
+  if(e.end&&Date.now()>=e.end){finishExam();return}
+  const i=e.i,id=e.ids[i],o=e.o[i],ans=e.a[i];
+  const answered=Object.keys(e.a).length;
+  const opts=o.map((oo,j)=>`<button class="opt ${ans===j?'pick':''}" data-xopt="${j}"><span class="k">${L[j]}</span><span>${esc(optText(id,oo))}</span></button>`).join('');
+  app.innerHTML=topbar(`${answered}/${e.ids.length} javob`,`<span class="timer" id="tm">${e.end?mmss((e.end-Date.now())/1000):'∞'}</span><button class="btn sm" data-act="xfin">Yakunlash</button>`,pct(answered,e.ids.length))+`
+  <div class="qwrap pad">
+    <div class="qmeta"><span>${i+1} / ${e.ids.length}</span><button class="star ${e.f[i]?'on':''}" data-act="xflag">${e.f[i]?'⚑ Keyinroq qarayman':'⚐ Keyinroq qarayman'}</button></div>
+    <p class="q">${esc(RAW[id-1][0])}</p>
+    <div class="opts">${opts}</div>
+    <div class="nav"><button class="btn" data-act="xprev" ${i===0?'disabled':''}>← Oldingi</button><button class="btn pri" data-act="xnext">${i+1<e.ids.length?'Keyingi →':'Yakunlash'}</button></div>
+    <div id="cf"></div>
+    <div class="sheet" aria-label="Savollar navigatsiyasi">${e.ids.map((_,k)=>`<button data-xgo="${k}" class="${e.a[k]!==undefined?'a':''} ${e.f[k]?'f':''} ${k===i?'cur':''}">${k+1}</button>`).join('')}</div>
+    <p class="note" style="margin-top:14px">Javob to'g'ri yoki noto'g'ri ekani sessiya oxirida ko'rsatiladi. ← → savollar orasida o'tish, 1–4 javob tanlash. Ostida chiziq — "keyinroq qarayman".</p>
+  </div>`;
+  startTick();
+}
+function startTick(){clearInterval(tick);tick=setInterval(()=>{const e=S.e,t=document.getElementById('tm');if(!e||!t){clearInterval(tick);return}if(!e.end)return;const left=(e.end-Date.now())/1000;t.textContent=mmss(left);t.classList.toggle('low',left<300);if(left<=0){clearInterval(tick);finishExam()}},500)}
+function askFinish(){
+  const e=S.e,miss=e.ids.length-Object.keys(e.a).length;
+  const cf=document.getElementById('cf');
+  cf.innerHTML=`<div class="confirm"><b>${miss?`${miss} ta savolga javob berilmagan. Baribir yakunlaysizmi?`:'Sessiyani yakunlaysizmi?'}</b><div class="cta"><button class="btn pri" data-act="xdone">Ha, yakunlash</button><button class="btn" data-act="xcancel">Davom etish</button></div></div>`;
+  cf.scrollIntoView({block:'center'});
+}
+function finishExam(){
+  clearInterval(tick);const e=S.e;if(!e)return;
+  let ok=0;e.ids.forEach((id,k)=>{const a=e.a[k];if(a!==undefined){const g=e.o[k][a]===0;if(g)ok++;rec(id,g)}});
+  const n=e.ids.length,p=pct(ok,n),sec=Math.round(((e.end?Math.min(Date.now(),e.end):Date.now())-e.start)/1000);
+  S.h.push({d:Date.now(),n,ok,p,g:grade(p)[1],s:sec});S.h=S.h.slice(-50);
+  S.l={ids:e.ids,o:e.o,a:e.a,n,ok,p,s:sec,d:Date.now()};delete S.e;save();go('natija');
+}
+function result(){
+  const l=S.l;if(!l){go('');return}
+  const g=grade(l.p),miss=l.n-Object.keys(l.a).length;
+  const only=result.only;
+  const items=l.ids.map((id,k)=>{const a=l.a[k],ok=a!==undefined&&l.o[k][a]===0;if(only&&ok)return '';
+    return `<div class="rv"><p><span class="nm">${k+1}. № ${id}</span>${esc(RAW[id-1][0])}</p>${a!==undefined&&!ok?`<div class="a no">✗ ${esc(optText(id,l.o[k][a]))}</div>`:''}${a===undefined?'<div class="a" style="color:var(--mut)">— javob berilmagan</div>':''}<div class="a ok">✓ ${esc(optText(id,0))}</div></div>`}).join('');
+  app.innerHTML=topbar('Sessiya natijasi','')+`<div class="qwrap pad">
+    <div class="grade"><div class="g ${g[1]===2?'g2':''}">${g[1]}</div><div><h2 style="margin:0">${l.p}% — ${g[2]}</h2><span class="note">${fdate(l.d)}</span></div></div>
+    <div class="score"><div><b>${l.ok}/${l.n}</b><span>to'g'ri javob</span></div><div><b>${l.n-l.ok-miss}</b><span>xato</span></div><div><b>${miss}</b><span>javobsiz</span></div><div><b>${mmss(l.s)}</b><span>sarflangan vaqt</span></div></div>
+    <div class="cta"><button class="btn pri" data-act="exam">Yangi sessiya</button><button class="btn" data-act="ronly">${only?'Barcha savollarni ko\'rsatish':'Faqat xatolarni ko\'rsatish'}</button><a class="btn" href="#">Bosh sahifa</a></div>
+    <h3 style="margin:28px 0 6px">Tahlil</h3>${items||'<p class="note">Xato yo\'q — barakalla!</p>'}
+  </div>`;
+}
+
+/* ---------- ALL QUESTIONS ---------- */
+let qf='';
+function list(){
+  app.innerHTML=topbar('Barcha savollar','')+`<div class="qwrap pad" style="max-width:980px">
+    <div class="search"><input id="qs" type="search" placeholder="Savol yoki javob matnidan qidirish" value="${esc(qf)}" autocomplete="off"><input id="qn" class="num" type="number" min="1" max="${N}" placeholder="№ ga o'tish" inputmode="numeric"></div>
+    <p class="note" id="qc"></p><div id="ql"></div></div>`;
+  renderList();
+}
+function renderList(hl){
+  const f=norm(qf.trim());
+  const ids=range(1,N).filter(id=>!f||RAW[id-1].some(t=>norm(t).includes(f)));
+  document.getElementById('qc').textContent=f?`${ids.length} ta savol topildi`:`${N} ta savol. To'g'ri javob yashil rangda.`;
+  document.getElementById('ql').innerHTML=ids.map(id=>`<div class="li ${hl===id?'hl':''}" id="q${id}"><span class="nm">${id}.</span><div><p>${esc(RAW[id-1][0])}</p><div class="ans">✓ ${esc(RAW[id-1][1])}</div></div>${starBtn(id)}</div>`).join('')||'<div class="empty">Hech narsa topilmadi</div>';
+}
+
+/* ---------- STATS ---------- */
+function stats(){
+  const m=mastered(),worked=range(1,N).filter(i=>S.q[i]).length;
+  const avg=S.h.length?Math.round(S.h.reduce((a,h)=>a+h.p,0)/S.h.length):0;
+  const blocks=range(1,NB).map(bk=>{const ids=range((bk-1)*BS+1,Math.min(bk*BS,N));const mm=ids.filter(i=>st(i)===3).length;return `<div class="hb"><span>${ids[0]}–${ids[ids.length-1]}</span><span class="tr"><i style="width:${pct(mm,ids.length)}%"></i></span><b>${mm}/${ids.length}</b></div>`}).join('');
+  const top=range(1,N).filter(i=>S.q[i]&&S.q[i].x>0).sort((a,b)=>S.q[b].x-S.q[a].x||S.q[a].t-S.q[b].t).slice(0,10);
+  app.innerHTML=topbar('Statistika','')+`<div class="qwrap pad" style="max-width:1100px">
+    <div class="score"><div><b>${m}</b><span>o'zlashtirilgan</span></div><div><b>${worked}</b><span>ishlangan</span></div><div><b>${N-worked}</b><span>hali ishlanmagan</span></div><div><b>${S.h.length?avg+'%':'—'}</b><span>sessiyalarda o'rtacha (${S.h.length} ta)</span></div></div>
+    <div class="two">
+      <div><h2>Bloklar bo'yicha</h2><div class="hbars">${blocks}</div></div>
+      <div><h2>Sessiyalar natijasi</h2>${S.h.length?`<div class="fig" id="ch"></div>`:'<div class="empty">Hali sessiya ishlanmagan</div>'}
+        ${S.h.length?`<div class="scroll" style="margin-top:14px"><table><thead><tr><th>Sana</th><th class="r">Savol</th><th class="r">To'g'ri</th><th class="r">Foiz</th><th class="r">Baho</th><th class="r">Vaqt</th></tr></thead><tbody>${S.h.slice().reverse().map(h=>`<tr><td>${fdate(h.d)}</td><td class="r">${h.n}</td><td class="r">${h.ok}</td><td class="r">${h.p}%</td><td class="r">${h.g}</td><td class="r">${mmss(h.s)}</td></tr>`).join('')}</tbody></table></div>`:''}
+      </div>
+    </div>
+    <h2 style="margin-top:36px">Eng ko'p xato qilingan savollar</h2>
+    ${top.length?top.map(id=>`<div class="li"><span class="nm">${id}.</span><div><p>${esc(RAW[id-1][0])}</p><div class="ans">✓ ${esc(RAW[id-1][1])}</div></div><span class="note" style="white-space:nowrap">${S.q[id].x} marta xato</span></div>`).join(''):'<div class="empty">Hozircha xato yo\'q</div>'}
+    <h2 style="margin-top:36px">Progressni ko'chirish</h2>
+    <p class="note">Baza yo'q, shuning uchun natijalar shu brauzerda saqlanadi. Boshqa qurilmaga o'tkazish uchun faylga saqlang yoki matnni nusxalab, u yerda "Tiklash"ga qo'ying.</p>
+    <div class="cta" style="margin-bottom:10px"><button class="btn" data-act="exp">Faylga saqlash</button><button class="btn" data-act="cp">Matnni nusxalash</button><label class="btn" style="cursor:pointer">Fayldan tiklash<input id="imf" type="file" accept=".json,application/json" hidden></label></div>
+    <textarea id="imt" placeholder="Progress matnini shu yerga qo'ying va &quot;Tiklash&quot;ni bosing"></textarea>
+    <div class="cta" style="margin-top:10px"><button class="btn" data-act="imp">Tiklash</button><span class="note" id="imsg"></span></div>
+    <div style="margin-top:28px" id="rst"><button class="btn danger" data-act="reset1">Hamma natijalarni tozalash</button></div>
+  </div>`;
+  if(S.h.length)drawChart();
+}
+let ro=null;
+function drawChart(){
+  const s=document.getElementById('ch');if(!s)return;
+  const draw=()=>{const W=s.clientWidth,H=s.clientHeight,h=S.h,ml=40,mr=16,mt=16,mb=28,iw=W-ml-mr,ih=H-mt-mb;
+    const x=i=>ml+(h.length===1?iw/2:i*iw/(h.length-1)),y=p=>mt+ih-(p/100)*ih;
+    const grid=[0,56,71,86,100].map(p=>`<line x1="${ml}" x2="${W-mr}" y1="${y(p)}" y2="${y(p)}" stroke="var(--line)" ${p&&p<100?'stroke-dasharray="3 4"':''}/><text x="${ml-6}" y="${y(p)+4}" text-anchor="end">${p}</text>`).join('');
+    const pts=h.map((d,i)=>`${x(i)},${y(d.p)}`).join(' ');
+    const last=h[h.length-1];
+    s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Sessiyalar foizi">${grid}<polyline points="${pts}" fill="none" stroke="var(--ok)" stroke-width="2.5"/>${h.map((d,i)=>`<circle cx="${x(i)}" cy="${y(d.p)}" r="4" fill="var(--ok)"/>`).join('')}<text x="${Math.min(x(h.length-1),W-mr-30)}" y="${y(last.p)-10}" text-anchor="middle" style="fill:var(--ink);font-weight:700">${last.p}%</text><text x="${ml}" y="${H-8}">1-sessiya</text><text x="${W-mr}" y="${H-8}" text-anchor="end">${h.length}-sessiya</text></svg>`};
+  if(ro)ro.disconnect();ro=new ResizeObserver(draw);ro.observe(s);
+}
+function exportText(){return JSON.stringify({app:K,v:1,q:S.q,h:S.h,b:S.b})}
+function importText(t,msg){try{const d=JSON.parse(t);if(!d||d.app!==K||typeof d.q!=='object')throw 0;S.q=d.q||{};S.h=d.h||[];S.b=d.b||{};fix();save();stats();document.getElementById('imsg').textContent='Progress tiklandi.'}catch(e){document.getElementById('imsg').textContent='Bu progress fayli emas yoki buzilgan.'}}
+
+/* ---------- ROUTER ---------- */
+function go(h){if(location.hash.slice(1)===h)route();else location.hash=h}
+function route(){
+  clearInterval(tick);
+  const h=location.hash.slice(1);let m;
+  if((m=h.match(/^mashq-(\d+)$/))){const bk=Math.min(Math.max(+m[1],1),NB);if(!P||P.kind!=='blok'||P.bk!==bk){startPractice('blok',range((bk-1)*BS+1,Math.min(bk*BS,N)),`${bk}-blok · ${(bk-1)*BS+1}–${Math.min(bk*BS,N)}`);P.bk=bk}practice()}
+  else if(h==='xatolar'){if(!P||P.kind!=='xato')startPractice('xato',wrongIds(),'Xatolar ustida ishlash');practice()}
+  else if(h==='belgilar'){if(!P||P.kind!=='belgi')startPractice('belgi',markIds(),'Belgilangan savollar');practice()}
+  else if(h==='qayta'&&P)practice();
+  else if(h==='imtihon')exam();
+  else if(h==='natija')result();
+  else if(h==='savollar')list();
+  else if(h==='statistika')stats();
+  else{P=null;home()}
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);
+
+app.addEventListener('click',ev=>{
+  const t=ev.target.closest('button,[data-go]');if(!t)return;
+  const d=t.dataset;
+  if(d.go){go(d.go);return}
+  if(d.opt!==undefined){practiceAnswer(+d.opt);return}
+  if(d.star){const id=+d.star;S.b[id]?delete S.b[id]:S.b[id]=1;save();t.outerHTML=starBtn(id);return}
+  if(d.xopt!==undefined){const e=S.e;e.a[e.i]=+d.xopt;save();exam();return}
+  if(d.xgo!==undefined){S.e.i=+d.xgo;save();exam();return}
+  const a=d.act;
+  if(a==='pnext')practiceNext();
+  else if(a==='redo'){const w=P._wrong;startPractice('qayta',w,'Xatolarni qayta ishlash');go('qayta')}
+  else if(a==='again'){const k=P.kind,ids=P.ids.slice(),t=P.title,bk=P.bk;startPractice(k,k==='blok'?ids.sort((x,y)=>x-y):ids,t);P.bk=bk;practice()}
+  else if(a==='exam')newExam(SESSION.n,SESSION.min);
+  else if(a==='examc'){const n=+document.getElementById('exn').value||50,mm=Math.max(0,+document.getElementById('exm').value||0);newExam(n,mm)}
+  else if(a==='dropexam'){delete S.e;save();home()}
+  else if(a==='xprev'){if(S.e.i>0){S.e.i--;save();exam()}}
+  else if(a==='xnext'){if(S.e.i+1<S.e.ids.length){S.e.i++;save();exam()}else askFinish()}
+  else if(a==='xflag'){S.e.f[S.e.i]?delete S.e.f[S.e.i]:S.e.f[S.e.i]=1;save();exam()}
+  else if(a==='xfin')askFinish();
+  else if(a==='xdone')finishExam();
+  else if(a==='xcancel')document.getElementById('cf').innerHTML='';
+  else if(a==='ronly'){result.only=!result.only;result()}
+  else if(a==='ord'){S.ord=S.ord==='seq'?'mix':'seq';save();P=null;home()}
+  else if(a==='fs+'||a==='fs-'){S.qs=Math.min(1.4,Math.max(.85,Math.round((S.qs+(a==='fs+'?.1:-.1))*100)/100));save();applyPrefs()}
+  else if(a==='theme'){S.th=S.th===undefined?'dark':S.th==='dark'?'light':undefined;if(!S.th)document.documentElement.removeAttribute('data-theme');save();applyPrefs();home()}
+  else if(a==='exp'){try{const b=new Blob([exportText()],{type:'application/json'}),u=URL.createObjectURL(b),l=document.createElement('a');l.href=u;l.download='informatika-progress.json';document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);document.getElementById('imsg').textContent='Fayl yuklab olinmasa, "Matnni nusxalash"dan foydalaning.'}catch(e){}}
+  else if(a==='cp'){const tx=exportText();document.getElementById('imt').value=tx;(navigator.clipboard?navigator.clipboard.writeText(tx):Promise.reject()).then(()=>document.getElementById('imsg').textContent='Nusxalandi. Boshqa qurilmada shu yerga qo\'yib, "Tiklash"ni bosing.',()=>document.getElementById('imsg').textContent='Matn maydonda — uni belgilab, nusxalang.')}
+  else if(a==='imp')importText(document.getElementById('imt').value);
+  else if(a==='reset1')document.getElementById('rst').innerHTML=`<div class="confirm"><b>Barcha natijalar, belgilar va sessiyalar tarixi o'chiriladi. Ishonchingiz komilmi?</b><div class="cta"><button class="btn danger" data-act="reset2">Ha, tozalash</button><button class="btn" data-act="reset0">Bekor qilish</button></div></div>`;
+  else if(a==='reset0')stats();
+  else if(a==='reset2'){S={th:S.th,qs:S.qs};fix();save();P=null;go('')}
+});
+app.addEventListener('input',ev=>{
+  if(ev.target.id==='qs'){qf=ev.target.value;renderList()}
+  if(ev.target.id==='qn'){const n=+ev.target.value;if(n>=1&&n<=N){qf='';document.getElementById('qs').value='';renderList(n);const el=document.getElementById('q'+n);el&&el.scrollIntoView({block:'center'})}}
+});
+app.addEventListener('change',ev=>{
+  if(ev.target.id==='imf'&&ev.target.files[0]){const r=new FileReader();r.onload=()=>importText(String(r.result));r.readAsText(ev.target.files[0])}
+});
+document.addEventListener('keydown',ev=>{
+  if(ev.target.closest&&ev.target.closest('input,textarea,select'))return;
+  const h=location.hash.slice(1),k=ev.key.toUpperCase();
+  const idx='1234'.indexOf(k)>=0?'1234'.indexOf(k):'ABCD'.indexOf(k);
+  const inP=P&&!P.done&&/^(mashq-\d+|xatolar|belgilar|qayta)$/.test(h)&&P.ids.length;
+  if(inP){if(idx>=0&&P.a[P.i]===undefined){practiceAnswer(idx);ev.preventDefault()}else if(ev.key==='Enter'&&P.a[P.i]!==undefined){practiceNext();ev.preventDefault()}}
+  else if(h==='imtihon'&&S.e){
+    if(idx>=0){S.e.a[S.e.i]=idx;save();exam()}
+    else if(ev.key==='ArrowRight'&&S.e.i+1<S.e.ids.length){S.e.i++;save();exam()}
+    else if(ev.key==='ArrowLeft'&&S.e.i>0){S.e.i--;save();exam()}
+  }
+});
+route();
+}
+</script>
+
+</body>
+</html>
