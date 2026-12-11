@@ -289,16 +289,17 @@ function exam(){
   if(e.end&&Date.now()>=e.end){finishExam();return}
   const i=e.i,id=e.ids[i],o=e.o[i],ans=e.a[i];
   const answered=Object.keys(e.a).length;
-  const opts=o.map((oo,j)=>`<button class="opt ${ans===j?'pick':''}" data-xopt="${j}"><span class="k">${L[j]}</span><span>${esc(optText(id,oo))}</span></button>`).join('');
-  app.innerHTML=topbar(`${answered}/${e.ids.length} javob`,`<span class="timer" id="tm">${e.end?mmss((e.end-Date.now())/1000):'∞'}</span><button class="btn sm" data-act="xfin">Yakunlash</button>`,pct(answered,e.ids.length))+`
+  let okc=0;for(const k in e.a)if(e.o[k][e.a[k]]===0)okc++;
+  const opts=o.map((oo,j)=>{let c='';if(ans!==undefined){if(oo===0)c='ok';else if(ans===j)c='no'}
+    return `<button class="opt ${c}" data-xopt="${j}" ${ans!==undefined?'disabled':''}><span class="k">${L[j]}</span><span>${esc(optText(id,oo))}</span></button>`}).join('');
+  let fb='';if(ans!==undefined)fb=o[ans]===0?'<div class="fb ok">To\'g\'ri!</div>':`<div class="fb no">Noto'g'ri. To'g'ri javob: ${L[o.indexOf(0)]}</div>`;
+  app.innerHTML=topbar(`${answered}/${e.ids.length} javob`,`<span class="timer" style="font-size:15px">✓ ${okc} · ✗ ${answered-okc}</span><span class="timer" id="tm">${e.end?mmss((e.end-Date.now())/1000):'∞'}</span><button class="btn sm" data-act="xfin">Yakunlash</button>`,pct(answered,e.ids.length))+`
   <div class="qwrap pad">
-    <div class="qmeta"><span>${i+1} / ${e.ids.length}</span><button class="star ${e.f[i]?'on':''}" data-act="xflag">${e.f[i]?'⚑ Keyinroq qarayman':'⚐ Keyinroq qarayman'}</button></div>
+    <div class="qmeta"><span>${i+1} / ${e.ids.length}</span>${starBtn(id)}</div>
     <p class="q">${esc(RAW[id-1][0])}</p>
-    <div class="opts">${opts}</div>
+    <div class="opts">${opts}</div>${fb}
     <div class="nav"><button class="btn" data-act="xprev" ${i===0?'disabled':''}>← Oldingi</button><button class="btn pri" data-act="xnext">${i+1<e.ids.length?'Keyingi →':'Yakunlash'}</button></div>
     <div id="cf"></div>
-    <div class="sheet" aria-label="Savollar navigatsiyasi">${e.ids.map((_,k)=>`<button data-xgo="${k}" class="${e.a[k]!==undefined?'a':''} ${e.f[k]?'f':''} ${k===i?'cur':''}">${k+1}</button>`).join('')}</div>
-    <p class="note" style="margin-top:14px">Javob to'g'ri yoki noto'g'ri ekani sessiya oxirida ko'rsatiladi. ← → savollar orasida o'tish, 1–4 javob tanlash. Ostida chiziq — "keyinroq qarayman".</p>
   </div>`;
   startTick();
 }
@@ -408,7 +409,7 @@ app.addEventListener('click',ev=>{
   if(d.go){go(d.go);return}
   if(d.opt!==undefined){practiceAnswer(+d.opt);return}
   if(d.star){const id=+d.star;S.b[id]?delete S.b[id]:S.b[id]=1;save();t.outerHTML=starBtn(id);return}
-  if(d.xopt!==undefined){const e=S.e;e.a[e.i]=+d.xopt;save();exam();return}
+  if(d.xopt!==undefined){const e=S.e;if(e.a[e.i]!==undefined)return;e.a[e.i]=+d.xopt;save();exam();const nb=app.querySelector('[data-act=xnext]');nb&&nb.focus();return}
   if(d.xgo!==undefined){S.e.i=+d.xgo;save();exam();return}
   const a=d.act;
   if(a==='pnext')practiceNext();
@@ -448,7 +449,8 @@ document.addEventListener('keydown',ev=>{
   const inP=P&&!P.done&&/^(mashq-\d+|xatolar|belgilar|qayta)$/.test(h)&&P.ids.length;
   if(inP){if(idx>=0&&P.a[P.i]===undefined){practiceAnswer(idx);ev.preventDefault()}else if(ev.key==='Enter'&&P.a[P.i]!==undefined){practiceNext();ev.preventDefault()}}
   else if(h==='imtihon'&&S.e){
-    if(idx>=0){S.e.a[S.e.i]=idx;save();exam()}
+    if(idx>=0&&S.e.a[S.e.i]===undefined){S.e.a[S.e.i]=idx;save();exam()}
+    else if(ev.key==='Enter'&&S.e.a[S.e.i]!==undefined){ev.preventDefault();if(S.e.i+1<S.e.ids.length){S.e.i++;save();exam()}else askFinish()}
     else if(ev.key==='ArrowRight'&&S.e.i+1<S.e.ids.length){S.e.i++;save();exam()}
     else if(ev.key==='ArrowLeft'&&S.e.i>0){S.e.i--;save();exam()}
   }
